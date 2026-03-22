@@ -1,0 +1,27 @@
+0 verbose cli /usr/local/Cellar/node/23.10.0_1/bin/node /usr/local/bin/npm
+1 info using npm@11.7.0
+2 info using node@v23.10.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/macbookpro/Sites/Italy/CRM/frontend/.npmrc
+5 silly config load:file:/Users/macbookpro/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--package-lock-only" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/macbookpro/Sites/Italy/CRM/frontend/.npm-cache/_logs/2026-01-14T23_05_38_141Z-
+10 verbose logfile /Users/macbookpro/Sites/Italy/CRM/frontend/.npm-cache/_logs/2026-01-14T23_05_38_141Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+14 silly idealTree buildDeps
+15 silly fetch manifest eslint-config-next@15.5.9
+16 silly packumentCache full:https://registry.npmjs.org/eslint-config-next cache-miss
+17 http fetch GET https://registry.npmjs.org/eslint-config-next attempt 1 failed with ENOTFOUND
+18 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with ENOTFOUND
+19 http fetch GET https://registry.npmjs.org/eslint-config-next attempt 2 failed with ENOTFOUND
+20 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with ENOTFOUND
+21 http fetch GET https://registry.npmjs.org/eslint-config-next attempt 3 failed with ENOTFOUND
+22 silly placeDep ROOT eslint-config-next@ REPLACE for: frontend@0.1.0 want: 15.5.9
+23 http cache https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.1.18.tgz 1ms (cache hit)
+24 silly tarball no local data for https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.1.18.tgz. Extracting by manifest.
+25 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.1.18.tgz attempt 1 failed with ENOTFOUND
+26 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.1.18.tgz attempt 2 failed with ENOTFOUND

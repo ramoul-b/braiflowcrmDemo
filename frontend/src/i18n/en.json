@@ -1,0 +1,2161 @@
+{
+  "signin": {
+    "title": "Sign in to your workspace",
+    "subtitle": "Enter your email and password.",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "submit": "Sign in",
+    "passwordUpdated": {
+      "title": "Password updated",
+      "desc": "You can now sign in with the new password."
+    }
+  },
+  "verifyEmail": {
+    "title": "Verify your email",
+    "subtitle": "We are confirming your email address.",
+    "loading": "Verifying…",
+    "success": "Email verified successfully.",
+    "error": "Unable to verify this email link.",
+    "missing": "Verification link is missing.",
+    "login": "Go to login"
+  },
+  "toast": {
+    "created": "Created",
+    "saved": "Saved",
+    "signedIn": {
+      "title": "Signed in",
+      "desc": "Welcome back, {name}!"
+    },
+    "signin": {
+      "error": {
+        "title": "Unable to sign in"
+      }
+    },
+    "unexpected": {
+      "title": "Unexpected error",
+      "desc": "Please try again in a moment."
+    }
+  },
+  "contacts": {
+    "header": "Contacts",
+    "singular": "Contact",
+    "search": "Name, email or phone",
+    "searchPlaceholder": "Name or contact",
+    "new": "New contact",
+    "reload": "Reload",
+    "exportCsv": "Export CSV",
+    "importCsv": "Import CSV",
+    "importTitle": "Import Contacts",
+    "importDesc": "Upload a CSV, map columns, then import.",
+    "importHelp": "Upload CSV; you will map columns next.",
+    "hasHeader": "First row contains headers",
+    "import": {
+      "fields": {
+        "first_name": "First name",
+        "last_name": "Last name",
+        "email": "Email",
+        "phone": "Phone",
+        "notes": "Notes",
+        "owner_id": "Owner ID",
+        "team_id": "Team ID",
+        "company_name": "Company (name)",
+        "company_website": "Company website",
+        "company_domain": "Company domain",
+        "company_sector": "Company sector",
+        "company_city": "Company city",
+        "company_region": "Company region",
+        "company_country": "Company country",
+        "company_id": "Company ID (link only)"
+      },
+      "delimiter": "Delimiter",
+      "delimiterAuto": "Auto",
+      "delimiterTab": "Tab"
+    },
+    "refreshed": {
+      "title": "Contacts refreshed"
+    },
+    "unavailable": {
+      "title": "Contacts unavailable"
+    },
+    "create": {
+      "success": {
+        "title": "Contact created",
+        "desc": "The contact has been added."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Contact updated",
+        "desc": "Changes have been saved."
+      }
+    },
+    "delete": {
+      "success": {
+        "title": "Contact deleted"
+      },
+      "confirm": {
+        "title": "Delete contact?",
+        "description": "This action cannot be undone. The contact will be permanently removed."
+      }
+    },
+    "summary": "{count, plural, one {# contact tracked in your account.} other {# contacts tracked in your account.}}"
+  },
+  "products": {
+    "importCsv": "Import CSV",
+    "importTitle": "Import Products",
+    "importDesc": "Upload a CSV, map columns, then import.",
+    "importHelp": "Upload CSV; you will map columns next.",
+    "import": {
+      "fields": {
+        "sku": "SKU",
+        "name": "Name",
+        "unit_price": "Unit price",
+        "currency": "Currency",
+        "tax_id": "Tax ID",
+        "active": "Active"
+      },
+      "delimiter": "Delimiter",
+      "delimiterAuto": "Auto",
+      "delimiterTab": "Tab"
+    }
+  },
+  "empty": {
+    "default": "Nothing here yet.",
+    "contacts": "No contacts yet. Import your CSV or create the first one.",
+    "companies": "No companies yet. Create your first one.",
+    "leads": "No leads yet. Convert a contact or import your first batch.",
+    "teams": "No teams yet."
+  },
+  "tips": {
+    "companyLinking": "Tip: you can also set a primary company directly from the contact edit screen via the Company ID field."
+  },
+  "duplicates": {
+    "title": "Potential duplicate",
+    "description": "The server reported a duplicate entry (status 409).",
+    "body": "A similar contact already exists. Consider editing the existing one or adjust the email/phone.",
+    "viewRecord": "View record",
+    "keepEditing": "Keep editing",
+    "backToList": "Back to list"
+  },
+  "placeholders": {
+    "domainExample": "acme.com",
+    "urlExample": "https://acme.com",
+    "companyNotes": "Important details about the company",
+    "emailExample": "name@example.com",
+    "phoneExample": "+33 1 23 45 67 89",
+    "jobTitle": "Sales Manager",
+    "ownerId": "12",
+    "teamId": "01JABCDEFG...",
+    "leadSource": "inbound / outbound / referral",
+    "teamName": "Operations",
+    "userId": "42",
+    "pipelineId": "01PIPELINE...",
+    "stageId": "Stage ID",
+    "companyId": "Company ID",
+    "it_tax_code": "XXXXXXXXXXXXXX",
+    "it_pec": "pec@pec.it",
+    "it_sdi": "XXXXXXX",
+    "fr_vat_number": "FR..XXXXXXXXX",
+    "siren": "9 digits",
+    "siret": "14 digits",
+    "rcs_city": "Paris",
+    "ape": "6201Z",
+    "it_vat_number": "ITxxxxxxxxxxx",
+    "it_regime": "RF01 / RF02 / ..."
+  },
+  "leads": {
+    "header": "Leads",
+    "singular": "Lead",
+    "reload": "Reload",
+    "new": "New lead",
+    "status": {
+      "new": "New",
+      "contacted": "Contacted",
+      "qualified": "Qualified",
+      "disqualified": "Disqualified"
+    },
+    "refreshed": {
+      "title": "Leads refreshed"
+    },
+    "unavailable": {
+      "title": "Leads unavailable"
+    },
+    "delete": {
+      "success": {
+        "title": "Lead deleted"
+      },
+      "failed": {
+        "title": "Delete failed"
+      },
+      "confirm": {
+        "title": "Delete lead?",
+        "description": "This action cannot be undone. The lead will be permanently removed."
+      }
+    },
+    "searchPlaceholder": "Name or source",
+    "summary": "{count, plural, one {# lead tracked.} other {# leads tracked.}}",
+    "create": {
+      "success": {
+        "title": "Lead created",
+        "desc": "The lead has been added."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Lead updated",
+        "desc": "Changes have been saved."
+      }
+    },
+    "convert": {
+      "action": "Convert",
+      "success": {
+        "title": "Lead converted",
+        "desc": "We created records from this lead."
+      },
+      "error": {
+        "title": "Conversion failed"
+      }
+    }
+  },
+  "companies": {
+    "header": "Companies",
+    "reload": "Reload",
+    "new": "New company",
+    "refreshed": {
+      "title": "Companies refreshed",
+      "desc": "Latest companies have been loaded."
+    },
+    "unavailable": {
+      "title": "Companies unavailable"
+    },
+    "delete": {
+      "success": {
+        "title": "Company deleted"
+      },
+      "failed": {
+        "title": "Delete failed"
+      },
+      "confirm": {
+        "title": "Delete company?",
+        "description": "This action cannot be undone. The company will be permanently removed."
+      }
+    },
+    "searchPlaceholder": "Name, domain or website",
+    "summary": "{count, plural, one {# company tracked.} other {# companies tracked.}}",
+    "primaryContacts": "Primary contacts",
+    "france": {
+      "header": "France"
+    },
+    "italy": {
+      "header": "Italy (FatturaPA)"
+    },
+    "linkContacts": "Link contacts",
+    "linked": {
+      "loading": "Loading linked contacts…",
+      "empty": "No linked contacts yet.",
+      "link": {
+        "success": {
+          "title": "Linked",
+          "desc": "Contact linked to company."
+        },
+        "failed": {
+          "title": "Link failed",
+          "fallbackDesc": "Unable to link"
+        }
+      },
+      "unlink": {
+        "success": {
+          "title": "Unlinked",
+          "desc": "Contact unlinked from company."
+        },
+        "failed": {
+          "title": "Unlink failed",
+          "fallbackDesc": "Unable to unlink"
+        }
+      }
+    },
+    "link": {
+      "contactIdLabel": "Contact ID to link"
+    },
+    "unlink": {
+      "contactIdLabel": "Contact ID to unlink"
+    }
+  },
+  "docs": {
+    "index": {
+      "title": "User Guides",
+      "subtitle": "Learn the product module by module."
+    },
+    "sections": {
+      "gettingStarted": "Getting started",
+      "admin": "Administration",
+      "sales": "Sales",
+      "finance": "Finance"
+    },
+    "nav": {
+      "gettingStarted": "Getting started",
+      "navigationSearch": "Navigation & Search",
+      "rbac": "RBAC (Roles & Permissions)",
+      "overview": "Admin overview",
+      "account": "Account",
+      "users": "Users",
+      "teams": "Teams",
+      "settingsBranding": "Settings & Branding",
+      "contacts": "Contacts",
+      "companies": "Companies",
+      "quotes": "Quotes",
+      "invoices": "Invoices",
+      "webhooks": "Webhooks",
+      "audit": "Audit",
+      "ops": "Ops",
+      "templates": "Email Templates"
+    },
+    "gettingStarted": {
+      "title": "Getting started",
+      "intro": "Create your workspace, choose language & country (country_code), and set up your first team.",
+      "signup": {
+        "title": "Sign up",
+        "desc": "Sign up creates your tenant and the owner user."
+      },
+      "country": {
+        "title": "Country",
+        "desc": "Country initializes the tax pack (France/Italy) and related UI (VAT, FatturaPA)."
+      },
+      "teams": {
+        "title": "Default team",
+        "desc": "A default team is created. You can add more later."
+      }
+    },
+    "navigationSearch": {
+      "title": "Navigation & Search",
+      "intro": "Navigate efficiently, filter lists and use the ⌘K palette.",
+      "cmdk": {
+        "title": "Command palette",
+        "desc": "Open the palette to search entities/actions, with keyboard navigation."
+      },
+      "filters": {
+        "title": "Filters & Scope",
+        "desc": "Filter by team (My team/All) depending on your *.view_all permissions."
+      }
+    },
+    "rbac": {
+      "title": "RBAC (Roles & Permissions)",
+      "intro": "Access control is based on roles and permissions, scoped by team.",
+      "roles": {
+        "title": "Roles",
+        "desc": "Roles group permissions. Admin can assign/revoke per team."
+      },
+      "permissions": {
+        "title": "Permissions",
+        "desc": "Permissions govern access to actions (e.g., quotes.send).",
+        "items": {}
+      },
+      "teams": {
+        "title": "Team scope",
+        "desc": "Most rights apply to the current team; *.view_all widens the scope."
+      }
+    },
+    "teams": {
+      "title": "Teams",
+      "intro": "Manage teams, add members and control data scope.",
+      "add": {
+        "title": "Add a team",
+        "desc": "Create a team, set a name and add members."
+      },
+      "members": {
+        "title": "Members",
+        "desc": "From team edit: autocomplete, add/remove members."
+      }
+    },
+    "contacts": {
+      "title": "Contacts",
+      "intro": "Create and manage contacts; validations, duplicates and country‑specific fields.",
+      "create": {
+        "title": "Create a contact",
+        "desc": "Enter identity and contact info; the UI surfaces duplicates (409)."
+      },
+      "packs": {
+        "title": "Country fields",
+        "desc": "Italy: CF/PEC/SDI; France: local phone/VAT validations."
+      }
+    },
+    "companies": {
+      "title": "Companies",
+      "intro": "Manage companies, unique domain and country fields (France/Italy).",
+      "create": {
+        "title": "Create a company",
+        "desc": "Enter name, unique domain and tax info based on the country."
+      },
+      "packs": {
+        "title": "Packs",
+        "desc": "France: VAT/SIREN/SIRET/RCS/APE. Italy: P.IVA/Regime/Bollo."
+      }
+    },
+    "quotes": {
+      "title": "Quotes",
+      "intro": "Create quotes, submit for approval and send to customers.",
+      "approval": {
+        "title": "Approval",
+        "desc": "Sending can be restricted until approval depending on your policy."
+      },
+      "send": {
+        "title": "Send",
+        "desc": "Generate PDF, use public/preview links and send by email."
+      }
+    },
+    "invoices": {
+      "title": "Invoices",
+      "intro": "Numbering, PDF sending, payments and statuses (paid/overdue).",
+      "numbering": {
+        "title": "Numbering",
+        "desc": "Sequences automatically number your invoices per account."
+      },
+      "payments": {
+        "title": "Payments & Credit Notes",
+        "desc": "Add payments, create credit notes and track balance."
+      }
+    }
+  },
+  "docsPortal": {
+    "layout": {
+      "kicker": "BraiFlow CRM",
+      "title": "Product Documentation",
+      "subtitle": "Operational documentation to run the platform in production: onboarding, business processes, governance and execution standards."
+    },
+    "sections": {
+      "start": "Get Started",
+      "modules": "Business Modules",
+      "operations": "Operations"
+    },
+    "nav": {
+      "gettingStarted": {
+        "title": "Getting Started",
+        "desc": "Production onboarding checklist in under 30 minutes."
+      },
+      "sales": {
+        "title": "Sales",
+        "desc": "Leads, deals, activities and commercial workflows."
+      },
+      "finance": {
+        "title": "Finance",
+        "desc": "Products, taxes, quotes, invoices and collections."
+      },
+      "admin": {
+        "title": "Admin",
+        "desc": "Users, teams, roles and governance."
+      },
+      "architecture": {
+        "title": "Architecture",
+        "desc": "System landscape, components and data flows."
+      },
+      "security": {
+        "title": "Security",
+        "desc": "Authentication, secrets and hardening baseline."
+      },
+      "releaseRunbook": {
+        "title": "Release Runbook",
+        "desc": "Preflight checks, deployment sequence and rollback."
+      },
+      "troubleshooting": {
+        "title": "Troubleshooting",
+        "desc": "Diagnostic guides for common production incidents."
+      }
+    },
+    "index": {
+      "overviewTitle": "Overview",
+      "overviewBody": "This knowledge base is organized for professional SaaS operations: standardized procedures, role boundaries, release checklists and practical runbooks.",
+      "standardTitle": "Documentation Standard",
+      "standardBody": "Any new feature must include documentation before production: goal, required permissions, test scenario and incident runbook."
+    },
+    "gettingStarted": {
+      "title": "Getting Started",
+      "subtitle": "Standard onboarding for a SaaS tenant in production.",
+      "day0": {
+        "title": "Day 0 Checklist",
+        "i1": "Create the tenant and validate country, currency and timezone.",
+        "i2": "Create teams (Sales, Finance, Ops) and set the default team.",
+        "i3": "Assign RBAC roles per team using least-privilege.",
+        "i4": "Configure products, taxes and the initial sales pipeline.",
+        "i5": "Load demo scenarios if needed for onboarding and training."
+      },
+      "day1": {
+        "title": "Day 1 Checklist",
+        "i1": "Create a lead, convert it into contact + deal, and move deal stages.",
+        "i2": "Create a quote, generate PDF and validate customer access.",
+        "i3": "Convert quote to invoice and test the payment flow.",
+        "i4": "Run workflow in simulate mode, then execute mode if authorized."
+      },
+      "exit": {
+        "title": "Onboarding Exit Criteria",
+        "i1": "A full Lead -> Deal -> Quote -> Invoice cycle works without 4xx/5xx errors.",
+        "i2": "Permissions correctly block sensitive actions outside assigned roles.",
+        "i3": "Exports and PDFs are reachable through stable front URLs."
+      }
+    },
+    "sales": {
+      "title": "Sales Modules",
+      "subtitle": "Standard sales process to drive commercial performance.",
+      "flow": {
+        "title": "Recommended Flow",
+        "i1": "Qualify leads with source and scoring criteria.",
+        "i2": "Convert qualified leads to contact + deal.",
+        "i3": "Operate pipeline stages with linked activities.",
+        "i4": "Trigger follow-ups with workflow automations."
+      },
+      "kpi": {
+        "title": "Minimum KPI Set",
+        "i1": "Lead-to-deal conversion rate by team.",
+        "i2": "Pipeline velocity (average time per stage).",
+        "i3": "Open vs completed activities volume.",
+        "i4": "Weighted pipeline amount in progress."
+      },
+      "quality": {
+        "title": "Quality Controls",
+        "i1": "Contact deduplication by email/phone is active.",
+        "i2": "Owner/team assignment is valid before conversion.",
+        "i3": "Mandatory fields are completed before critical stage transitions."
+      }
+    },
+    "finance": {
+      "title": "Finance Modules",
+      "subtitle": "Quote-to-cash lifecycle: setup, control and execution.",
+      "prereq": {
+        "title": "Prerequisites",
+        "i1": "Product catalog is complete with unit prices and units.",
+        "i2": "Tax rules are configured for each country context.",
+        "i3": "Quote and invoice numbering sequences are validated."
+      },
+      "process": {
+        "title": "Standard Process",
+        "i1": "Create quote with lines, discount and tax calculations.",
+        "i2": "Send or submit quote for approval per internal policy.",
+        "i3": "Convert accepted quote into invoice.",
+        "i4": "Track payment, dunning and credit note issuance."
+      },
+      "compliance": {
+        "title": "Compliance Controls",
+        "i1": "Required fiscal fields are validated by jurisdiction.",
+        "i2": "PDF links are served from front URLs (not raw backend storage).",
+        "i3": "Payment status and webhook events remain traceable."
+      }
+    },
+    "admin": {
+      "title": "Admin Modules",
+      "subtitle": "Governance standards, access security and operations.",
+      "access": {
+        "title": "Access Governance",
+        "i1": "Create users per team with minimum required role.",
+        "i2": "Grant advanced permissions only to managers/owners.",
+        "i3": "Review RBAC changes weekly."
+      },
+      "incident": {
+        "title": "Incident Runbook",
+        "i1": "Define scope: tenant, team, module and endpoint.",
+        "i2": "Inspect app logs, web logs and queue status.",
+        "i3": "Apply permission/config/data fix.",
+        "i4": "Record incident in audit trail with short postmortem."
+      },
+      "release": {
+        "title": "Release Checklist",
+        "i1": "Migrations completed and shared storage links are valid.",
+        "i2": "Smoke tests pass: auth, workflow run-test, quote PDF, invoice PDF.",
+        "i3": "www-data write permissions are valid on storage and bootstrap/cache."
+      }
+    },
+    "architecture": {
+      "title": "Architecture",
+      "subtitle": "Reference architecture for production operations.",
+      "stack": {
+        "title": "Technology Stack",
+        "i1": "Frontend: Next.js application served by PM2.",
+        "i2": "Backend: Laravel API with queue workers.",
+        "i3": "Data: relational database and shared storage for generated assets."
+      },
+      "topology": {
+        "title": "Runtime Topology",
+        "i1": "Traffic hits front and API domains through web server reverse proxy.",
+        "i2": "Current release points to immutable release directory.",
+        "i3": "Shared storage is symlinked across releases for persistence."
+      },
+      "dataflow": {
+        "title": "Critical Data Flows",
+        "i1": "CRM entities are scoped by account and team permissions.",
+        "i2": "Documents are generated by API and consumed from front routes.",
+        "i3": "Workflow and agent executions generate auditable logs."
+      }
+    },
+    "security": {
+      "title": "Security",
+      "subtitle": "Baseline controls for access, data and operations.",
+      "auth": {
+        "title": "Authentication & Authorization",
+        "i1": "Authenticate via secured session/token flows.",
+        "i2": "Enforce RBAC permissions for sensitive actions.",
+        "i3": "Use team scope by default; elevate only with explicit permissions."
+      },
+      "secrets": {
+        "title": "Secrets Management",
+        "i1": "Store production secrets in shared env files, never in git.",
+        "i2": "Rotate webhook and API secrets periodically.",
+        "i3": "Verify required env values before each deployment."
+      },
+      "hardening": {
+        "title": "Operational Hardening",
+        "i1": "Keep storage and cache ownership aligned with runtime user.",
+        "i2": "Reload PHP-FPM and web server after sensitive config changes.",
+        "i3": "Monitor abnormal traffic and keep audit trails enabled."
+      }
+    },
+    "releaseRunbook": {
+      "title": "Release Runbook",
+      "subtitle": "Deployment sequence with controls and rollback path.",
+      "preflight": {
+        "title": "Preflight",
+        "i1": "Validate target commit SHA and workflow inputs.",
+        "i2": "Ensure shared env files and storage permissions are correct.",
+        "i3": "Check database connectivity and migration readiness."
+      },
+      "deploy": {
+        "title": "Deployment",
+        "i1": "Build frontend/backend artifacts in CI and upload release archive.",
+        "i2": "Extract new release, run migrations and link shared storage.",
+        "i3": "Switch current symlink, restart PM2 apps, reload services."
+      },
+      "rollback": {
+        "title": "Rollback",
+        "i1": "Repoint current symlink to the previous healthy release.",
+        "i2": "Restart frontend and queue processes.",
+        "i3": "Re-run smoke checks and document incident timeline."
+      }
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "subtitle": "Fast diagnostics for the most frequent incidents.",
+      "workflow500": {
+        "title": "Workflow Run-Test returns 500",
+        "i1": "Check write permissions for storage/logs and storage/framework/views.",
+        "i2": "Clear optimize cache and reload PHP-FPM/Apache.",
+        "i3": "Tail Laravel and web server logs while reproducing the call."
+      },
+      "pdf404": {
+        "title": "Quote/Invoice PDF returns 404",
+        "i1": "Verify shared storage symlink is active on current release.",
+        "i2": "Check document exists under shared storage public path.",
+        "i3": "Ensure front URL is used instead of raw backend storage URL."
+      },
+      "commands": {
+        "title": "Useful Commands"
+      }
+    }
+  },
+  "teams": {
+    "header": "Teams",
+    "singular": "Team",
+    "reload": "Reload",
+    "new": "New team",
+    "members": "Members",
+    "search_user": "Search user",
+    "current_members": "Current members",
+    "summary": "{count, plural, one {# team} other {# teams}}",
+    "delete": {
+      "success": {
+        "title": "Team deleted"
+      }
+    },
+    "add": {
+      "success": {
+        "title": "Member added"
+      },
+      "failed": {
+        "title": "Add failed",
+        "desc": "Unable to add"
+      }
+    },
+    "set_default": "Set default",
+    "set_default_success": "Default team set",
+    "team": "Team"
+  },
+  "teamToasts": {
+    "create": {
+      "success": {
+        "title": "Team created"
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Team updated"
+      }
+    }
+  },
+  "nav": {
+    "overview": "Overview",
+    "contacts": "Contacts",
+    "leads": "Leads",
+    "deals": "Deals",
+    "companies": "Companies",
+    "products": "Products",
+    "quotes": "Quotes",
+    "invoices": "Invoices",
+    "taxes": "Taxes",
+    "teams": "Teams",
+    "activities": "Activities",
+    "agents": "Agents",
+    "agentApprovals": "Agent approvals",
+    "workflows": "Workflows",
+    "accounts": "Accounts",
+    "users": "Users",
+    "rolesRbac": "Roles & RBAC",
+    "permissions": "Permissions",
+    "webhooks": "Webhooks",
+    "usage": "Usage",
+    "navigation": "Navigation",
+    "admin": "Admin",
+    "rbac": "RBAC",
+    "roles": "Roles",
+    "pipelines": "Pipelines",
+    "license": "License",
+    "settings": "Settings",
+    "rgpd": "RGPD",
+    "docs": "Docs",
+    "localization": "Localization",
+    "groups": {
+      "work": "Work",
+      "relationships": "Relationships",
+      "finance": "Finance",
+      "admin": "Admin",
+      "platform": "Platform"
+    },
+    "workspaceSwitcher": {
+      "label": "Workspace",
+      "sales": "Sales",
+      "admin": "Admin"
+    }
+  },
+  "admin": {
+    "ai": {
+      "title": "AI Playground",
+      "subtitle": "Quickly test summaries and drafting.",
+      "summary": {
+        "title": "Summary",
+        "placeholder": "Paste text to summarize...",
+        "generate": "Generate summary"
+      },
+      "draft": {
+        "title": "Draft email",
+        "placeholder": "Describe the email you want...",
+        "generate": "Generate draft",
+        "subject": "Subject",
+        "body": "Body"
+      },
+      "usage": {
+        "pageTitle": "AI Usage",
+        "pageSubtitle": "Account-wide analytics and spend.",
+        "backToPlayground": "AI Playground",
+        "title": "Usage",
+        "subtitle": "Last N days (account scope).",
+        "fullLink": "Open analytics",
+        "refresh": "Refresh",
+        "export": "Export CSV",
+        "requests": "Requests",
+        "tokens": "Tokens",
+        "cost": "Cost (USD)",
+        "latency": "Avg latency (ms)",
+        "widget": {
+          "title": "AI usage (7d)",
+          "subtitle": "Requests, tokens, cost, latency.",
+          "link": "Open AI usage"
+        },
+        "byAction": "By action",
+        "recent": "Recent requests",
+        "timeline": "Timeline",
+        "agents": {
+          "title": "Agents KPI",
+          "subtitle": "Runs, approvals and token cost.",
+          "runs": "Runs",
+          "successRate": "Success rate (%)",
+          "approvalsPending": "Approvals pending",
+          "approvalsDecided": "Approvals decided",
+          "costTokens": "Token cost",
+          "top": "Top agents"
+        }
+      }
+    },
+    "overview": {
+      "title": "Admin Overview"
+    },
+    "metrics": {
+      "users": "Users",
+      "teams": "Teams",
+      "quotes30": "Quotes (30d)",
+      "invoices30": "Invoices (30d)",
+      "revenue30": "Revenue (30d)",
+      "overdue": "Overdue invoices"
+    },
+    "account": {
+      "title": "Account",
+      "company": "Company name",
+      "locale": "Locale",
+      "currency": "Currency",
+      "timezone": "Timezone",
+      "country": "Country"
+    },
+    "users": {
+      "title": "Users",
+      "name": "Name",
+      "sessions": "Sessions"
+    },
+    "usage": {
+      "contacts30": "Contacts (30d)",
+      "contacts90": "Contacts (90d)",
+      "companies30": "Companies (30d)",
+      "companies90": "Companies (90d)",
+      "quotes30": "Quotes (30d)",
+      "quotes90": "Quotes (90d)",
+      "invoices30": "Invoices (30d)",
+      "invoices90": "Invoices (90d)",
+      "payments30": "Payments (30d)",
+      "payments90": "Payments (90d)",
+      "pdf": "PDF",
+      "title": "Usage",
+      "unavailable": "Usage metrics are not available."
+    },
+    "webhooks": {
+      "lastDelivery": "Last delivery",
+      "on": "On",
+      "off": "Off",
+      "title": "Webhooks"
+    },
+    "audit": {
+      "module": "Module",
+      "actor_id": "Actor user_id"
+    },
+    "templates": {
+      "sendTestPrompt": "Send test to (email)",
+      "testSent": "Test sent",
+      "keys": {
+        "quotes_send": "Quotes: Send",
+        "invoices_send": "Invoices: Send",
+        "portal_magic_link": "Portal: Magic Link"
+      },
+      "vars": "Available variables: {{company.name}}, {{contact.name}}, {{quote.number}}, {{invoice.number}}, {{portal.link}}",
+      "title": "Templates"
+    },
+    "ops": {
+      "queues": {
+        "driver": "Driver",
+        "jobs": "Jobs",
+        "failed": "Failed",
+        "lastFailed": "Last failed",
+        "retryLastFailed": "Retry last failed",
+        "retryDispatched": "Retry dispatched",
+        "title": "Queues",
+        "unavailable": "Queue metrics are not available."
+      },
+      "search": {
+        "hostOptional": "Host (optional)",
+        "reindex": "Reindex",
+        "reindex_ok": "Reindex started",
+        "title": "Search",
+        "types": "Types",
+        "failed": "Reindex failed"
+      }
+    },
+    "rgpd": {
+      "title": "RGPD Requests",
+      "subtitle": "Export, rectification, deletion requests.",
+      "status": {
+        "pending": "Pending",
+        "completed": "Completed",
+        "rejected": "Rejected"
+      }
+    }
+  },
+  "i18n": {
+    "manager": {
+      "subtitle": "Edit translations visually; changes apply instantly on this browser."
+    }
+  },
+  "common": {
+    "overrides": "Overrides",
+    "docsHint": "Browse product docs and guides.",
+    "help": "Need a hand?",
+    "openDocs": "Open docs",
+    "unassigned": "Unassigned",
+    "all": "All",
+    "clear": "Clear",
+    "name": "Name",
+    "no": "No",
+    "searchLabel": "Search",
+    "total": "Total"
+  },
+  "actions": {
+    "refresh": "Refresh",
+    "retry": "Retry",
+    "logout": "Logout",
+    "reload": "Reload",
+    "submitted": "Submitted",
+    "new": "New",
+    "back": "Back",
+    "accept": "Accept",
+    "reject": "Reject",
+    "add": "Add",
+    "addMember": "Add member",
+    "cancel": "Cancel",
+    "copied": "Copied",
+    "create": "Create",
+    "created": "Created",
+    "delete": "Delete",
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "duplicate": "Duplicate",
+    "edit": "Edit",
+    "link": "Link",
+    "move": "Move",
+    "next": "Next",
+    "prev": "Prev",
+    "remove": "Remove",
+    "save": "Save",
+    "unlink": "Unlink",
+    "upload": "Upload",
+    "view": "View"
+  },
+  "agents": {
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "approvals": {
+      "title": "Approvals inbox",
+      "pendingLabel": "actions",
+      "statusProposed": "Proposed",
+      "statusApproved": "Approved",
+      "statusRejected": "Rejected",
+      "statusExecuted": "Executed",
+      "filterActionType": "Action type",
+      "searchPlaceholder": "Search by id, type, agent...",
+      "executedAfterApproval": "Approved and executed"
+    },
+    "role": "Role",
+    "runs": "Runs",
+    "logs": "Actions",
+    "actionType": "Action",
+    "trigger": "Trigger",
+    "testRun": "Test run",
+    "testRunOk": "Test run created"
+  },
+  "forms": {
+    "name": "Name",
+    "status": "Status",
+    "createdAt": "Created",
+    "roles": {
+      "title": "Roles",
+      "subtitle": "Create, duplicate and delete roles.",
+      "create": "Create role",
+      "duplicate": "Duplicate role",
+      "duplicate_btn": "Duplicate",
+      "name": "Role name",
+      "select_source": "Select source role…"
+    },
+    "quotes": {
+      "send": "Send",
+      "sent": "Sent",
+      "defaultSubject": "Your quote",
+      "defaultBody": "Please find your quote attached.",
+      "submitForApproval": "Submit for approval",
+      "approve": "Approve",
+      "reject": "Reject",
+      "public": "Public link",
+      "publicLink": "Public link",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "preview": "Preview",
+      "download": "Download PDF",
+      "noFile": "No file available",
+      "convertToInvoice": "Convert to invoice",
+      "status": {
+        "draft": "Draft",
+        "sent": "Sent",
+        "accepted": "Accepted",
+        "declined": "Declined"
+      }
+    },
+    "settings": {
+      "pageTitle": "Settings",
+      "pageSubtitle": "Manage your workspace configuration.",
+      "title": "Branding & Settings",
+      "subtitle": "Update your company branding and app settings.",
+      "logo": "Logo",
+      "logo_uploaded": "Logo uploaded",
+      "primary_color": "Primary color",
+      "secondary_color": "Secondary color",
+      "footers": "Footers",
+      "pdf_footer_text": "PDF footer",
+      "email_footer_text": "Email footer",
+      "sections": {
+        "general": "General",
+        "branding": "Branding",
+        "customFields": "Custom fields",
+        "workflowTemplates": "Workflow templates",
+        "integrations": "Integrations"
+      },
+      "general": {
+        "placeholder": "General workspace preferences will live here."
+      },
+      "customFields": {
+        "placeholder": "Configure custom fields for your CRM objects."
+      },
+      "workflowTemplates": {
+        "placeholder": "Manage default workflow templates for your teams."
+      },
+      "integrations": {
+        "placeholder": "Connect BraiFlow to external tools and services."
+      }
+    },
+    "france": {
+      "tva": {
+        "subtitle": "Summary by VAT rate for the period.",
+        "period_label": "Period (YYYY-MM)",
+        "export": "Export CSV",
+        "rate": "Rate",
+        "base": "Base",
+        "tax": "Tax",
+        "lines": "Lines",
+        "period": "Period"
+      }
+    },
+    "actions": {
+      "close": "Close",
+      "back": "Back",
+      "exportCsv": "Export CSV",
+      "add": "Add",
+      "remove": "Remove",
+      "view": "View",
+      "prev": "Prev",
+      "next": "Next",
+      "refresh": "Refresh",
+      "logout": "Logout",
+      "accept": "Accept",
+      "reject": "Reject",
+      "publish": "Publish",
+      "edit": "Edit",
+      "delete": "Delete",
+      "new": "New",
+      "reload": "Reload",
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "create": "Create",
+      "created": "Created",
+      "saved": "Saved",
+      "send": "Send",
+      "sent": "Sent",
+      "queued": "Queued",
+      "deleted": "Deleted",
+      "sendConfirm": "Send this invoice to the customer?",
+      "open": "Open",
+      "link": "Link",
+      "unlink": "Unlink",
+      "linking": "Linking…",
+      "unlinking": "Unlinking…",
+      "adding": "Adding…",
+      "addMember": "Add member",
+      "move": "Move",
+      "submitted": "Submitted"
+    },
+    "loading": {
+      "default": "Loading…",
+      "saving": "Saving…",
+      "contacts": "Loading contacts…",
+      "leads": "Loading leads…",
+      "teams": "Loading teams…",
+      "companies": "Loading companies…"
+    },
+    "common": {
+      "all": "All",
+      "created": "Created",
+      "skipped": "skipped",
+      "search": "Search",
+      "searchLabel": "Search",
+      "cancel": "Cancel",
+      "save": "Save changes",
+      "create": "Create",
+      "delete": "Delete",
+      "total": "Total",
+      "help": "Need a hand?",
+      "openDocs": "Open docs",
+      "docsHint": "Browse the documentation for layout and pattern guidance.",
+      "clear": "Clear",
+      "refreshing": "Refreshing…",
+      "unassigned": "Unassigned",
+      "yes": "Yes",
+      "no": "No",
+      "ok": "OK",
+      "check": "Check"
+    },
+    "tables": {
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "type": "Type",
+      "owner": "Owner",
+      "team": "Team",
+      "status": "Status",
+      "amount": "Amount",
+      "default": "Default",
+      "members": "Members",
+      "actions": "Actions",
+      "domain": "Domain",
+      "website": "Website",
+      "website_or_domain": "Website or domain",
+      "sector": "Sector",
+      "no_email": "No email",
+      "unassigned": "Unassigned",
+      "na": "n/a",
+      "no_team": "No team"
+    },
+    "pipeline": "Pipeline",
+    "reports": {
+      "period": "Period",
+      "drilldown": {
+        "title": "Revenue drill-down",
+        "totalsBy": "Totals by {by}",
+        "group": "Group"
+      }
+    },
+    "billing": {
+      "addPayment": "Add payment",
+      "addPaymentDesc": "Record a payment for this invoice",
+      "paymentAdded": "Payment added",
+      "createCreditNote": "Create credit note",
+      "createCreditNoteDesc": "Generate a credit note for this invoice",
+      "creditNoteCreated": "Credit note created",
+      "summary": "Summary",
+      "payments": "Payments",
+      "balance": "Balance",
+      "noPayments": "No payments yet",
+      "creditNotes": "Credit notes",
+      "noCreditNotes": "No credit notes",
+      "customer": "Customer",
+      "billingAddress": "Billing address",
+      "shippingAddress": "Shipping address",
+      "deletePayment": "Delete payment",
+      "deletePaymentConfirm": "Are you sure you want to delete this payment?",
+      "cash": "Cash",
+      "transfer": "Bank transfer",
+      "card": "Card"
+    },
+    "filters": {
+      "none": "None",
+      "scope": "Scope",
+      "myTeam": "My team",
+      "all": "All",
+      "resetTitle": "Reset filters"
+    },
+    "auth": {
+      "checking": "Checking session…",
+      "backToLogin": "Back to login",
+      "forgot": {
+        "title": "Reset your password",
+        "subtitle": "Enter the email associated with your account.",
+        "email": "Email",
+        "submit": "Send reset link",
+        "success": {
+          "title": "Email sent",
+          "desc": "If the address exists we just emailed you a reset link."
+        }
+      },
+      "reset": {
+        "title": "Choose a new password",
+        "subtitle": "Enter and confirm your new password below.",
+        "email": "Email",
+        "password": "New password",
+        "password_confirmation": "Confirm password",
+        "submit": "Update password",
+        "invalid": "Your reset link is invalid or expired.",
+        "requestNewLink": "Request a new link",
+        "success": {
+          "title": "Password reset",
+          "desc": "You can now sign in with your new password."
+        }
+      }
+    },
+    "signup": {
+      "needWorkspace": "Need a workspace?",
+      "createTenant": "Create your tenant"
+    },
+    "signupForm": {
+      "preparing": "Preparing workspace…",
+      "title": "Create your workspace",
+      "subtitle": "3 quick steps to configure your tenant, localization and owner credentials.",
+      "steps": {
+        "company": {
+          "title": "Organization",
+          "desc": "Tenant name and default team"
+        },
+        "localization": {
+          "title": "Localization",
+          "desc": "Language, currency and timezone"
+        },
+        "owner": {
+          "title": "Owner account",
+          "desc": "Identity and access of the first user"
+        }
+      },
+      "fields": {
+        "companyName": "Company name",
+        "teamName": "Default team",
+        "locale": "Locale",
+        "country": "Country",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "fullName": "Full name",
+        "email": "Work email",
+        "password": "Password",
+        "passwordConfirm": "Confirm password"
+      },
+      "placeholders": {
+        "companyName": "e.g. BraiFlow",
+        "teamName": "e.g. Sales"
+      },
+      "headsUp": {
+        "title": "Heads up",
+        "desc": "We will bootstrap default roles, permissions and pipeline once the account is created. You can refine them later in the settings."
+      },
+      "localizationTip": {
+        "title": "Tip",
+        "desc": "Localization values drive date formats, default currency for deals and localisation tokens for your team. You can override them per user later."
+      },
+      "security": {
+        "title": "Security reminder",
+        "desc": "Password must follow platform policies (12+ chars, cases, number & symbol). Two-factor can be enabled after onboarding."
+      },
+      "actions": {
+        "back": "Back",
+        "next": "Next step",
+        "create": "Create workspace",
+        "creating": "Creating workspace…",
+        "signInInstead": "Sign in instead"
+      },
+      "alreadyHaveAccount": "Already have an account?",
+      "stepOf": "Step {current} of {total}",
+      "errors": {
+        "companyNameRequired": "Company name is required.",
+        "selectLocale": "Select a locale.",
+        "selectCurrency": "Select a billing currency.",
+        "selectTimezone": "Select a timezone.",
+        "selectCountry": "Select a country.",
+        "fullNameRequired": "Your full name is required.",
+        "emailRequired": "Email is required.",
+        "passwordRequired": "Password is required.",
+        "passwordConfirmRequired": "Confirm your password.",
+        "passwordsMismatch": "Passwords do not match."
+      }
+    },
+    "sections": {
+      "overview": "Overview",
+      "accounts": "Accounts",
+      "directory": "Directory",
+      "workspace": "Workspace",
+      "sales": "Sales",
+      "billing": "Billing",
+      "catalog": "Catalog"
+    },
+    "overview": {
+      "reporting": "Reporting",
+      "allTeams": "All teams",
+      "stat": {
+        "activeContacts": {
+          "label": "Active contacts",
+          "desc": "Available in your BraiFlow tenant"
+        },
+        "pipelineLeads": {
+          "label": "Pipeline leads",
+          "desc": "Qualified & ready to convert"
+        },
+        "companies": {
+          "label": "Companies",
+          "desc": "Accounts in your workspace"
+        },
+        "rolesAssigned": {
+          "label": "Roles assigned",
+          "desc": "RBAC profiles for this session"
+        },
+        "permissions": {
+          "label": "Permissions",
+          "desc": "Fine-grained access rules applied"
+        }
+      },
+      "noData": "No data",
+      "revenue": {
+        "header": "Revenue (last {count} {range})",
+        "range": {
+          "periods": "periods",
+          "month": "months"
+        },
+        "sumByMonth": "Sum of payments by month"
+      },
+      "arAging": {
+        "header": "A/R Aging (balance due)",
+        "labels": {
+          "current": "Current",
+          "d1_30": "1-30",
+          "d31_60": "31-60",
+          "d61_90": "61-90",
+          "d90_plus": "90+"
+        }
+      },
+      "revenueBy": {
+        "header": "Revenue by {group} (last {count} months)",
+        "groupBy": "Group by",
+        "group": {
+          "owner": "Owner",
+          "team": "Team"
+        }
+      },
+      "latestContacts": {
+        "title": "Latest contacts",
+        "summary": "{count, plural, one {# total contact in your account.} other {# total contacts in your account.}}"
+      }
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "pageOf": "Page {current} of {last}"
+    },
+    "errors": {
+      "generic": "Error",
+      "duplicate": "Duplicate"
+    },
+    "validation": {
+      "domain_invalid": "Invalid domain (e.g., acme.com)",
+      "url_invalid": "Invalid URL (e.g., https://acme.com)",
+      "phone_e164": "Phone must be in E.164 format, e.g. +33123456789"
+    },
+    "dialog": {
+      "confirm": {
+        "title": "Confirm action",
+        "description": "Are you sure?",
+        "confirm": "Confirm",
+        "cancel": "Cancel",
+        "working": "Working…"
+      }
+    },
+    "workspace": {
+      "updated": {
+        "title": "Workspace updated",
+        "desc": "Latest permissions and tenant data loaded."
+      },
+      "refresh_failed": {
+        "title": "Refresh failed",
+        "desc": "Please retry or sign in again."
+      },
+      "signin_required": "Authenticate to access your CRM workspace.",
+      "welcome": "Welcome back, {name}",
+      "tenant": "Tenant",
+      "title": "Workspace",
+      "logout_failed": "Unable to logout",
+      "signing_out": "Signing out…"
+    },
+    "companiesToasts": {
+      "create": {
+        "success": {
+          "title": "Company created",
+          "desc": "The company has been added."
+        }
+      },
+      "update": {
+        "success": {
+          "title": "Company updated",
+          "desc": "Changes have been saved."
+        }
+      }
+    },
+    "search": {
+      "placeholder": "Search… (⌘K)",
+      "sections": {
+        "contacts": "Contacts",
+        "leads": "Leads",
+        "companies": "Companies",
+        "deals": "Deals"
+      },
+      "noResults": "No results",
+      "hint": "Press Enter to open selected result • Esc to close",
+      "allTeams": "All teams",
+      "searching": "Searching…",
+      "close": "Close",
+      "index": "Search index",
+      "index_desc": "Rebuild Meilisearch indexes (contacts, leads, companies, deals).",
+      "reindex": "Rebuild search index",
+      "reindexed": "Reindex started"
+    },
+    "activities": {
+      "header": "Activities",
+      "pageTitle": "Activities",
+      "countLabel": "items",
+      "viewList": "List",
+      "viewCalendar": "Calendar",
+      "filters": {
+        "status": "Status",
+        "type": "Type",
+        "due": "Due"
+      },
+      "status": {
+        "open": "Open",
+        "closed": "Closed"
+      },
+      "types": {
+        "task": "Task",
+        "call": "Call",
+        "email": "Email"
+      },
+      "noDate": "No date",
+      "quickCreatePlaceholder": "Add a quick task…",
+      "create": {
+        "success": "Activity added",
+        "error": "Unable to add activity"
+      },
+      "toggle": {
+        "error": "Unable to update activity"
+      },
+      "markComplete": "Complete",
+      "markIncomplete": "Undo",
+      "empty": "No activity yet"
+    },
+    "license": {
+      "title": "License",
+      "subtitle": "Manage product license status",
+      "status": "Status",
+      "required": "Required",
+      "active": "Active",
+      "plan": "Plan",
+      "sub": "Subject",
+      "exp": "Expires",
+      "reason": "Reason",
+      "token": "License token (JWT)",
+      "activate": "Activate",
+      "activated": "License activated",
+      "invalid": "License invalid",
+      "inactiveBanner": "License is required and currently inactive. Some API routes will be restricted."
+    },
+    "invoices": {
+      "fpaSdi": "FPA / SDI",
+      "sdiStatus": "SDI status",
+      "sdiSend": "Send",
+      "sdiRetry": "Retry",
+      "sdiRetryTip": "Queue a manual retry",
+      "sdiStatusTip": "SDI esito status",
+      "sdiSubmissionCreated": "SDI submission created",
+      "sdiRetryQueued": "SDI retry queued",
+      "sdiId": "SDI ID",
+      "fpaValidation": "FPA Validation",
+      "fpaGenerate": "Generate XML",
+      "fpaDownload": "Download XML",
+      "fpaValidate": "Validate",
+      "eInvoicingItaly": "E-invoicing (Italy)",
+      "receivedAt": "Received at",
+      "attempts": "Attempts",
+      "status": {
+        "draft": "Draft",
+        "sent": "Sent",
+        "paid": "Paid",
+        "overdue": "Overdue"
+      }
+    },
+    "admin": {
+      "ops": {
+        "queues": {
+          "title": "Queues"
+        },
+        "search": {
+          "title": "Search",
+          "reindex": "Reindex",
+          "reindex_ok": "Reindex started",
+          "types": "Types"
+        }
+      }
+    },
+    "docsAdmin": {
+      "overview": {
+        "title": "Admin Overview",
+        "intro": "KPIs and health at a glance."
+      },
+      "account": {
+        "title": "Account Settings",
+        "intro": "Manage tenant details: company, locale, currency, timezone, country."
+      },
+      "users": {
+        "title": "Users",
+        "intro": "List, search and add users. Invitations and roles are managed under RBAC."
+      },
+      "webhooks": {
+        "title": "Webhooks",
+        "intro": "Configure outgoing webhooks with HMAC signature, rotate secrets and test delivery.",
+        "security": "Security",
+        "security_desc": "Events are signed with SHA-256 HMAC (header X-Signature). You can restrict by IP allowlist."
+      },
+      "audit": {
+        "title": "Audit Logs",
+        "intro": "Track sensitive actions (RBAC, account, webhooks, ops) with filters and CSV export."
+      },
+      "ops": {
+        "title": "Ops & Monitoring",
+        "intro": "Queues status and retry, search reindex tools, all actions audited."
+      }
+    },
+    "inactive": "Inactive",
+    "ape": "APE",
+    "cc": "CC",
+    "company": "Company",
+    "currency": "Currency",
+    "date": "Date",
+    "default_team": "Default team",
+    "discount": "Discount",
+    "code": "Code",
+    "domain": "Domain",
+    "email": "Email",
+    "expected_close_date": "Expected close date",
+    "first_name": "First name",
+    "fr_vat_number": "FR VAT number",
+    "it_bollo_auto": "IT bollo auto",
+    "it_pec": "PEC",
+    "it_regime": "Tax regime",
+    "it_reverse_charge": "Reverse charge",
+    "it_sdi": "SDI",
+    "it_split_payment": "Split payment",
+    "it_tax_code": "Tax code",
+    "it_vat_number": "IT VAT number",
+    "items": "Items",
+    "job_title": "Job title",
+    "last_name": "Last name",
+    "notes": "Notes",
+    "owner_id": "Owner",
+    "password": "Password",
+    "phone": "Phone",
+    "quantity": "Qty",
+    "rcs_city": "RCS city",
+    "score": "Score",
+    "sector": "Sector",
+    "siren": "SIREN",
+    "siret": "SIRET",
+    "source": "Source",
+    "stage": "Stage",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "rate": "Rate",
+    "team_id": "Team",
+    "to": "To",
+    "total": "Total",
+    "price": "Price",
+    "unit_price": "Unit price",
+    "active": "Active",
+    "user_id": "User ID",
+    "value": "Value"
+  },
+  "sections": {
+    "automations": "Automations",
+    "accounts": "Accounts",
+    "directory": "Directory",
+    "workspace": "Workspace",
+    "sales": "Sales"
+  },
+  "workflows": {
+    "type": "Type",
+    "trigger": "Trigger",
+    "triggers": {
+      "invoice_due_reminders": "Invoice due reminders",
+      "manual": "Manual"
+    },
+    "runTest": "Run Test",
+    "runTestOk": "Run Test OK",
+    "logs": "Logs",
+    "runs": "Runs",
+    "viewRuns": "View runs",
+    "runDetail": "Run detail",
+    "runMode": {
+      "simulate": "Simulate",
+      "execute": "Execute"
+    },
+    "metrics": {
+      "candidates": "Candidates",
+      "matched": "Matched",
+      "actions": "Actions",
+      "errors": "Errors"
+    },
+    "runItems": {
+      "entity": "Entity",
+      "matched": "Matched",
+      "actions": "Actions",
+      "mode": "Mode"
+    },
+    "runConfirm": {
+      "title": "Execute workflow",
+      "desc": "This will execute real actions."
+    },
+    "runModeDenied": "You are not allowed to execute workflows.",
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "disabled": "Disabled"
+    },
+    "version": "Version",
+    "publish": "Publish",
+    "publishSuccess": "Workflow published",
+    "exportJson": "Export JSON",
+    "exportCsv": "Export CSV",
+    "retry": "Retry",
+    "retrySuccess": "Retry executed",
+    "retryHint": "Retry failed actions below.",
+    "search": "Search runs…",
+    "timeline": "Timeline",
+    "timelineNoActions": "no actions",
+    "wizard": {
+      "title": "New workflow",
+      "subtitle": "Automations",
+      "helper": "Create a workflow in a few guided steps.",
+      "stepName": "Name & template",
+      "stepNameDesc": "Start with a template",
+      "stepTrigger": "Trigger",
+      "stepTriggerDesc": "When should it run?",
+      "stepConditions": "Conditions",
+      "stepConditionsDesc": "Optional filters",
+      "stepActions": "Actions",
+      "stepActionsDesc": "What happens next",
+      "stepReview": "Review",
+      "stepReviewDesc": "Ready to create",
+      "nameLabel": "Workflow name",
+      "namePlaceholder": "Invoice reminders",
+      "nameRequired": "Name is required.",
+      "templateLabel": "Template",
+      "templateInvoiceTitle": "Invoice reminder",
+      "templateInvoiceDesc": "Follow up before/after due date.",
+      "templateBlankTitle": "Blank workflow",
+      "templateBlankDesc": "Start from scratch with safe defaults.",
+      "triggerTitle": "Invoice due date trigger",
+      "triggerDesc": "Runs before or after the invoice due date.",
+      "daysLabel": "Days offsets",
+      "daysHelp": "Comma-separated values. Negative = before due date.",
+      "daysRequired": "Provide at least one day offset.",
+      "conditionsTitle": "No extra conditions yet",
+      "conditionsDesc": "This template uses invoice status and due date by default.",
+      "actionsEmail": "Send reminder email",
+      "actionsActivity": "Create follow-up task",
+      "actionsRequired": "Select at least one action.",
+      "emailSubject": "Email subject",
+      "emailBody": "Email body",
+      "emailCc": "CC recipients (optional)",
+      "reviewTitle": "Review summary",
+      "reviewName": "Name",
+      "reviewTrigger": "Trigger",
+      "reviewDays": "Days",
+      "reviewActions": "Actions",
+      "draft": "Save as draft",
+      "enable": "Create & enable",
+      "back": "Back",
+      "next": "Next"
+    },
+    "builder": {
+      "title": "Builder",
+      "tabBuilder": "Builder",
+      "tabJson": "Advanced JSON",
+      "canvasTitle": "Workflow flow",
+      "panelTitle": "Properties",
+      "unsupported": "This trigger type is not supported in the visual builder yet.",
+      "jsonReadonly": "Read-only",
+      "jsonEditable": "Editable",
+      "jsonEdit": "Edit JSON",
+      "jsonLock": "Lock JSON",
+      "jsonHint": "JSON is read-only until you unlock it.",
+      "jsonNoPerm": "You do not have permission to edit JSON.",
+      "actions": {
+        "addEmail": "Add email action",
+        "addTask": "Add task action",
+        "send_email": "Send email",
+        "create_task": "Create task"
+      },
+      "conditions": {
+        "group": "Group",
+        "addRule": "Add rule",
+        "addGroup": "Add group",
+        "empty": "No rules yet.",
+        "field": "field",
+        "op": "op",
+        "value": "value",
+        "count": "{count} rules"
+      },
+      "block": {
+        "trigger": "Trigger",
+        "conditions": "Conditions",
+        "actions": "Actions"
+      }
+    },
+    "templates": {
+      "saveTitle": "Save as template",
+      "name": "Template name",
+      "description": "Description",
+      "category": "Category",
+      "tags": "Tags (comma separated)",
+      "saveCta": "Save template",
+      "saved": "Template saved"
+    }
+  },
+  "france": {
+    "pack": {
+      "title": "France Pack",
+      "subtitle": "Legal mentions and tax details."
+    },
+    "tva": {
+      "title": "France VAT",
+      "subtitle": "Quarterly VAT declarations and rates.",
+      "period": "Period",
+      "period_label": "YYYY-Q (quarter)",
+      "base": "Taxable base",
+      "tax": "VAT",
+      "rate": "Rate",
+      "lines": "Lines",
+      "export": "Export"
+    }
+  },
+  "tables": {
+    "module": "Module",
+    "action": "Action",
+    "actor": "Actor",
+    "target": "Target",
+    "ip": "IP",
+    "team": "Team",
+    "actions": "Actions",
+    "type": "Type",
+    "amount": "Amount",
+    "default": "Default",
+    "domain": "Domain",
+    "email": "Email",
+    "members": "Members",
+    "na": "N/A",
+    "name": "Name",
+    "no_email": "No email",
+    "owner": "Owner",
+    "status": "Status",
+    "unassigned": "Unassigned",
+    "website": "Website"
+  },
+  "portal": {
+    "profile": {
+      "title": "Profile"
+    },
+    "rgpd": {
+      "title": "My Data",
+      "subtitle": "Export your data or request account deletion.",
+      "export": "Export JSON",
+      "delete": "Request deletion",
+      "requested": "Deletion request submitted."
+    },
+    "quotes": {
+      "title": "Quotes",
+      "accept": "Accept"
+    },
+    "invoices": {
+      "title": "Invoices",
+      "headers": {
+        "number": "#",
+        "actions": "Actions"
+      },
+      "pdf": "PDF",
+      "pay": "Pay",
+      "processing": "Payment processing",
+      "paySecurely": "Pay securely",
+      "completePayment": "Complete payment",
+      "checkout": "Checkout",
+      "pdf_error": "Unable to download PDF.",
+      "payment_error": "Payment error",
+      "intentCreated": "Payment intent created",
+      "stripe_missing": "Stripe not configured",
+      "summary": "Summary"
+    }
+  },
+  "workspace": {
+    "updated": {
+      "title": "Workspace updated",
+      "desc": "Latest permissions and tenant data loaded."
+    },
+    "refresh_failed": {
+      "title": "Refresh failed",
+      "desc": "Please retry or sign in again."
+    },
+    "signin_required": "Authenticate to access your CRM workspace.",
+    "welcome": "Welcome back, {name}",
+    "title": "Workspace",
+    "logout_failed": "Unable to logout",
+    "signing_out": "Signing out…",
+    "tenant": "Tenant"
+  },
+  "overview": {
+    "reporting": "Reporting",
+    "allTeams": "All teams",
+    "stat": {
+      "activeContacts": {
+        "label": "Active contacts",
+        "desc": "Available in your BraiFlow tenant"
+      },
+      "pipelineLeads": {
+        "label": "Pipeline leads",
+        "desc": "Qualified & ready to convert"
+      },
+      "companies": {
+        "label": "Companies",
+        "desc": "Accounts in your workspace"
+      },
+      "rolesAssigned": {
+        "label": "Roles assigned",
+        "desc": "RBAC profiles for this session"
+      },
+      "permissions": {
+        "label": "Permissions",
+        "desc": "Fine-grained access rules applied"
+      }
+    },
+    "revenue": {
+      "header": "Revenue (last {count} {range})",
+      "range": {
+        "periods": "periods",
+        "month": "months"
+      },
+      "sumByMonth": "Sum of payments by month"
+    },
+    "arAging": {
+      "header": "A/R Aging (balance due)",
+      "labels": {
+        "current": "Current",
+        "d1_30": "1-30",
+        "d31_60": "31-60",
+        "d61_90": "61-90",
+        "d90_plus": "90+"
+      }
+    },
+    "revenueBy": {
+      "header": "Revenue by {group} (last {count} months)",
+      "groupBy": "Group by",
+      "group": {
+        "owner": "Owner",
+        "team": "Team"
+      }
+    },
+    "latestContacts": {
+      "title": "Latest contacts",
+      "summary": "{count, plural, one {# total contact in your account.} other {# total contacts in your account.}}"
+    },
+    "noData": "No data"
+  },
+  "search": {
+    "placeholder": "Search… (⌘K)",
+    "noResults": "No results",
+    "reindex": "Rebuild search index",
+    "reindexed": "Reindex started",
+    "sections": {
+      "contacts": "Contacts",
+      "leads": "Leads",
+      "companies": "Companies",
+      "deals": "Deals"
+    },
+    "allTeams": "All teams"
+  },
+  "filters": {
+    "all": "All",
+    "myTeam": "My team",
+    "resetTitle": "Reset filters",
+    "scope": "Scope"
+  },
+  "pipelines": {
+    "name": "Name",
+    "created": "Pipeline created",
+    "updated": "Pipeline updated",
+    "deleted": "Pipeline deleted",
+    "deleteConfirm": "Delete pipeline? (stages without deals only)",
+    "list": "Pipelines",
+    "stages": "Stages",
+    "subtitle": "Manage pipelines and stages."
+  },
+  "stages": {
+    "name": "New stage name",
+    "created": "Stage created",
+    "updated": "Stage updated",
+    "deleted": "Stage deleted",
+    "deleteConfirm": "Delete stage? (no deals in stage)"
+  },
+  "deals": {
+    "header": "Deals",
+    "singular": "Deal",
+    "new": "New deal",
+    "kanban": {
+      "header": "Deals Kanban"
+    },
+    "create": {
+      "success": {
+        "title": "Created",
+        "desc": "The deal was added to the pipeline."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Saved",
+        "desc": "The deal was saved."
+      }
+    },
+    "move": {
+      "error": "Unable to move deal",
+      "success": "Deal moved",
+      "title": "Move Deal",
+      "desc": "Select a destination pipeline and stage."
+    },
+    "fallback": {
+      "desc": "Pipelines unavailable (using deals fallback)."
+    }
+  },
+  "quotes": {
+    "accept": "Accept",
+    "accepted": "Accepted",
+    "approve": "Approve",
+    "approved": "Approved",
+    "decline": "Decline",
+    "reject": "Reject",
+    "rejected": "Rejected",
+    "send": "Send",
+    "sent": "Sent",
+    "preview": "Preview",
+    "download": "Download PDF",
+    "noFile": "No file available",
+    "publicLink": "Public link",
+    "convertToInvoice": "Convert to invoice",
+    "defaultSubject": "Your quote",
+    "defaultBody": "Please find your quote attached.",
+    "submitForApproval": "Submit for approval",
+    "subtotalBeforeDiscount": "Subtotal (before discount)",
+    "subtotalAfterDiscount": "Subtotal after discount (HT)",
+    "status": {
+      "draft": "Draft",
+      "sent": "Sent",
+      "accepted": "Accepted",
+      "declined": "Declined"
+    }
+  },
+  "docsAdmin": {
+    "overview": {
+      "title": "Overview",
+      "intro": "Administration overview: account, users, roles, templates, webhooks, ops and audit."
+    },
+    "account": {
+      "title": "Account",
+      "intro": "Set company details, branding and locale defaults."
+    },
+    "users": {
+      "title": "Users",
+      "intro": "Invite users, manage teams and roles."
+    },
+    "templates": {
+      "title": "Email Templates",
+      "intro": "Customize per-locale subjects and bodies for Quotes, Invoices and Portal magic link.",
+      "variables": "Variables"
+    },
+    "webhooks": {
+      "title": "Webhooks",
+      "intro": "Configure outgoing webhooks with HMAC signature, rotate secrets and test delivery.",
+      "security": "Security",
+      "security_desc": "Events are signed with SHA-256 HMAC (header X-Signature). You can restrict by IP allowlist."
+    },
+    "ops": {
+      "title": "Ops & Monitoring",
+      "intro": "Queues status and retry, search reindex tools, all actions audited."
+    },
+    "audit": {
+      "title": "Audit Logs",
+      "intro": "Track sensitive actions (RBAC, account, webhooks, ops) with filters and CSV export."
+    }
+  },
+  "license": {
+    "inactiveBanner": "License is required and currently inactive. Some API routes will be restricted."
+  },
+  "loading": {
+    "default": "Loading…",
+    "companies": "Loading companies…",
+    "contacts": "Loading contacts…",
+    "leads": "Loading leads…",
+    "teams": "Loading teams…"
+  },
+  "companiesToasts": {
+    "create": {
+      "success": {
+        "desc": "Company created"
+      }
+    },
+    "update": {
+      "success": {
+        "desc": "Company updated"
+      }
+    }
+  },
+  "errors": {
+    "duplicate": "Duplicate entry",
+    "forbidden": "You do not have access.",
+    "generic": "Unexpected error"
+  },
+  "pagination": {
+    "next": "Next",
+    "previous": "Previous",
+    "pageOf": "Page {page} of {pages}"
+  },
+  "settings": {
+    "email_footer_text": "Email footer text",
+    "footers": "Footers",
+    "logo": "Logo",
+    "logo_uploaded": "Logo uploaded",
+    "pdf_footer_text": "PDF footer text",
+    "primary_color": "Primary color",
+    "secondary_color": "Secondary color",
+    "subtitle": "Branding and email templates",
+    "title": "Settings"
+  },
+  "validation": {
+    "phone_e164": "Invalid phone format (E.164)",
+    "domain_invalid": "Invalid domain",
+    "url_invalid": "Invalid URL"
+  },
+  "all_teams": "All teams",
+  "company_id": "Company ID",
+  "owner_id": "Owner",
+  "page": "Page",
+  "q": "Search",
+  "scope": "Scope",
+  "sort": "Sort",
+  "status": "Status",
+  "team_id": "Team",
+  "auth": {
+    "checking": "Checking session…"
+  },
+  "signup": {
+    "needWorkspace": "Need a workspace?",
+    "createTenant": "Create your tenant"
+  },
+  "dash": {
+    "header": {
+      "welcome": "Welcome back, {name}",
+      "meta": "Tenant: {tenant}  •  Team: {team}"
+    },
+    "loading": {
+      "cardTitle": "Dashboard"
+    },
+    "error": {
+      "cardTitle": "Dashboard"
+    },
+    "scope": {
+      "currentTeam": "Current team scope",
+      "allTeams": "All teams scope"
+    },
+    "empty": {
+      "default": "No data for this widget yet."
+    },
+    "widgets": {
+      "kpi": {
+        "revenue_mtd": {
+          "title": "Revenue MTD"
+        },
+        "pipeline_value": {
+          "title": "Pipeline value",
+          "help": "Calculated from {count} deals"
+        },
+        "tasks_due_today": {
+          "title": "Tasks due today",
+          "help": "Open tasks due today"
+        },
+        "team_target_progress": {
+          "title": "Team target progress"
+        }
+      },
+      "alert": {
+        "deals_stagnant": {
+          "title": "Stagnant deals",
+          "help": "Deals requiring follow-up"
+        },
+        "invoices_overdue": {
+          "title": "Overdue invoices",
+          "help": "Invoices currently overdue"
+        }
+      },
+      "list": {
+        "priority_deals": {
+          "title": "Priority deals"
+        },
+        "hot_leads": {
+          "title": "Hot leads"
+        }
+      },
+      "chart": {
+        "revenue_trend_6m": {
+          "title": "Revenue trend (6 months)"
+        },
+        "ar_aging": {
+          "title": "A/R aging"
+        },
+        "pipeline_by_owner": {
+          "title": "Pipeline by owner",
+          "help": "Pipeline distribution by owner"
+        }
+      },
+      "ai": {
+        "agent_pending_approvals": {
+          "title": "Agent approvals",
+          "help": "Pending approvals will appear here."
+        },
+        "smart_insight": {
+          "title": "Smart insight"
+        },
+        "sales_health_score": {
+          "title": "Sales health score"
+        }
+      }
+    },
+    "customize": {
+      "open": "Customize",
+      "resetLayout": "Reset layout",
+      "title": "Customize dashboard",
+      "help": "Hide/show widgets and reorder them with up/down actions.",
+      "visible": "Visible",
+      "up": "Up",
+      "down": "Down",
+      "unsaved": "You have unsaved dashboard changes.",
+      "saving": "Saving..."
+    },
+    "focus": {
+      "invoicesOverdue": "Overdue invoices",
+      "dealsStagnant": "Stagnant deals",
+      "tasksToday": "Tasks due today",
+      "agentApprovals": "Agent approvals pending",
+      "none": "No critical points today"
+    },
+    "kpi": {
+      "vsPreviousPeriod": "vs previous period",
+      "noVariation": "—"
+    },
+    "cta": {
+      "open": "Open",
+      "createTask": "Create task",
+      "qualify": "Qualify",
+      "convert": "Convert",
+      "more": "More"
+    },
+    "target": {
+      "goal": "goal",
+      "done": "done",
+      "reached": "reached"
+    },
+    "section": {
+      "reporting": "Reporting"
+    },
+    "insight": {
+      "defaultTitle": "No priority insight available"
+    },
+    "health": {
+      "good": "Low risk",
+      "moderate": "Moderate risk",
+      "risk": "High risk"
+    }
+  }
+}

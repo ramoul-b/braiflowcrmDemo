@@ -1,0 +1,61 @@
+name: Frontend CI
+
+on:
+  push:
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/frontend-ci.yml'
+  pull_request:
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/frontend-ci.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download API docs artifact (if present)
+        uses: actions/download-artifact@v4
+        with:
+          name: api-docs
+          path: storage/api-docs
+        continue-on-error: true
+
+      - name: Generate OpenAPI types
+        run: |
+          if [ -f ../storage/api-docs/api-docs.json ]; then 
+            npx openapi-typescript ../storage/api-docs/api-docs.json -o src/api/types.gen.ts; 
+          else 
+            echo 'No external api-docs artifact found, using repo version if available'; 
+            if [ -f ../backend/storage/api-docs/api-docs.json ]; then 
+              npx openapi-typescript ../backend/storage/api-docs/api-docs.json -o src/api/types.gen.ts; 
+            else 
+              echo 'No api-docs found; skipping typegen'; 
+            fi; 
+          fi
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build
+

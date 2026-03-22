@@ -1,0 +1,11 @@
+ParaTest v7.8.4 upon PHPUnit 11.5.40 by Sebastian Bergmann and contributors.
+
+Processes:     4
+Runtime:       PHP 8.3.25
+Configuration: /Users/macbookpro/Sites/Italy/CRM/backend/phpunit.xml
+
+................................                                  32 / 32 (100%)
+
+Time: 00:03.192, Memory: 28.00 MB
+
+OK (32 tests, 139 assertions)

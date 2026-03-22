@@ -1,0 +1,45 @@
+name: Backend OpenAPI Docs
+
+on:
+  push:
+    paths:
+      - 'backend/app/**'
+      - 'backend/routes/**'
+      - 'backend/composer.json'
+      - 'backend/composer.lock'
+      - 'backend/phpunit.xml'
+      - 'backend/storage/api-docs/**'
+
+permissions:
+  contents: write
+
+jobs:
+  generate-openapi:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer
+
+      - name: Install dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Generate OpenAPI docs
+        run: php artisan l5-swagger:generate
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add storage/api-docs/api-docs.json
+          git diff --cached --quiet || git commit -m "chore(openapi): update docs" && git push

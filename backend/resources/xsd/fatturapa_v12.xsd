@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"
+           xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"
+           elementFormDefault="qualified">
+  <!-- Minimal schema for local validation during tests. Not the official FatturaPA XSD. -->
+  <xs:element name="FatturaElettronica">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FatturaElettronicaHeader" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <!-- Allow any content inside header for minimal validation -->
+              <xs:any minOccurs="0" maxOccurs="unbounded" processContents="lax"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FatturaElettronicaBody" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <!-- Allow any content inside body for minimal validation -->
+              <xs:any minOccurs="0" maxOccurs="unbounded" processContents="lax"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="versione" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

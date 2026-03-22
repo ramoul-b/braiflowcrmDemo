@@ -1,0 +1,43 @@
+name: Backend Test Report
+
+on:
+  push:
+    paths:
+      - 'backend/**'
+  pull_request:
+    paths:
+      - 'backend/**'
+
+jobs:
+  test-report:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer
+
+      - name: Install dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Generate test report
+        run: |
+          chmod +x scripts/gen-test-report.sh
+          make test-report
+
+      - name: Upload test report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-tests-report
+          path: |
+            backend/tests-report.md
+            backend/tests-report-raw.txt

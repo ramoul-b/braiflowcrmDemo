@@ -1,0 +1,2161 @@
+{
+  "signin": {
+    "title": "Accedi al tuo workspace",
+    "subtitle": "Inserisci email e password.",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Ricordami",
+    "forgot": "Password dimenticata?",
+    "submit": "Accedi",
+    "passwordUpdated": {
+      "title": "Password aggiornata",
+      "desc": "Ora puoi accedere con la nuova password."
+    }
+  },
+  "verifyEmail": {
+    "title": "Verifica la tua email",
+    "subtitle": "Stiamo confermando il tuo indirizzo email.",
+    "loading": "Verifica…",
+    "success": "Email verificata con successo.",
+    "error": "Impossibile verificare questo link.",
+    "missing": "Link di verifica mancante.",
+    "login": "Vai al login"
+  },
+  "toast": {
+    "created": "Creato",
+    "saved": "Salvato",
+    "signedIn": {
+      "title": "Accesso eseguito",
+      "desc": "Bentornato, {name}!"
+    },
+    "signin": {
+      "error": {
+        "title": "Impossibile accedere"
+      }
+    },
+    "unexpected": {
+      "title": "Errore imprevisto",
+      "desc": "Riprova tra qualche istante."
+    }
+  },
+  "contacts": {
+    "header": "Contatti",
+    "singular": "Contatto",
+    "search": "Nome, email o telefono",
+    "searchPlaceholder": "Nome, email o telefono",
+    "new": "Nuovo contatto",
+    "reload": "Ricarica",
+    "exportCsv": "Esporta CSV",
+    "importCsv": "Importa CSV",
+    "importTitle": "Importa contatti",
+    "importDesc": "Carica un CSV, mappa le colonne e poi importa.",
+    "importHelp": "Carica un file CSV; mapperai le colonne in seguito.",
+    "hasHeader": "La prima riga contiene le intestazioni",
+    "import": {
+      "fields": {
+        "first_name": "Nome",
+        "last_name": "Cognome",
+        "email": "Email",
+        "phone": "Telefono",
+        "notes": "Note",
+        "owner_id": "ID proprietario",
+        "team_id": "ID team",
+        "company_name": "Azienda (nome)",
+        "company_website": "Sito web azienda",
+        "company_domain": "Dominio azienda",
+        "company_sector": "Settore azienda",
+        "company_city": "Città azienda",
+        "company_region": "Regione azienda",
+        "company_country": "Paese azienda",
+        "company_id": "ID azienda (solo collegamento)"
+      },
+      "delimiter": "Delimitatore",
+      "delimiterAuto": "Auto",
+      "delimiterTab": "Tab"
+    },
+    "refreshed": {
+      "title": "Contatti aggiornati"
+    },
+    "unavailable": {
+      "title": "Contatti non disponibili"
+    },
+    "create": {
+      "success": {
+        "title": "Contatto creato",
+        "desc": "Il contatto è stato aggiunto."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Contatto aggiornato",
+        "desc": "Le modifiche sono state salvate."
+      }
+    },
+    "delete": {
+      "success": {
+        "title": "Contatto eliminato"
+      },
+      "confirm": {
+        "title": "Eliminare il contatto?",
+        "description": "Questa azione è irreversibile. Il contatto verrà rimosso definitivamente."
+      }
+    },
+    "summary": "{count, plural, one {# contatto tracciato nel tuo account.} other {# contatti tracciati nel tuo account.}}"
+  },
+  "products": {
+    "importCsv": "Importa CSV",
+    "importTitle": "Importa prodotti",
+    "importDesc": "Carica un CSV, mappa le colonne e poi importa.",
+    "importHelp": "Carica un file CSV; mapperai le colonne in seguito.",
+    "import": {
+      "fields": {
+        "sku": "SKU",
+        "name": "Nome",
+        "unit_price": "Prezzo unitario",
+        "currency": "Valuta",
+        "tax_id": "ID imposta",
+        "active": "Attivo"
+      },
+      "delimiter": "Delimitatore",
+      "delimiterAuto": "Auto",
+      "delimiterTab": "Tab"
+    }
+  },
+  "empty": {
+    "default": "Nessun elemento.",
+    "contacts": "Nessun contatto. Importa un CSV o crea il primo.",
+    "companies": "Nessuna azienda. Crea la prima.",
+    "leads": "Nessun lead. Converti un contatto o importa il primo batch.",
+    "teams": "Nessun team."
+  },
+  "tips": {
+    "companyLinking": "Suggerimento: puoi anche impostare un’azienda principale direttamente dalla modifica del contatto tramite il campo Company ID."
+  },
+  "duplicates": {
+    "title": "Possibile duplicato",
+    "description": "Il server ha segnalato un elemento duplicato (stato 409).",
+    "body": "Esiste già un contatto simile. Modifica quello esistente o aggiorna email/telefono.",
+    "viewRecord": "Vedi scheda",
+    "keepEditing": "Continua modifica",
+    "backToList": "Torna all’elenco"
+  },
+  "placeholders": {
+    "domainExample": "es. acme.com",
+    "urlExample": "https://acme.com",
+    "companyNotes": "Dettagli importanti sull’azienda",
+    "emailExample": "nome@example.com",
+    "phoneExample": "+39 012 345 6789",
+    "jobTitle": "Responsabile vendite",
+    "ownerId": "12",
+    "teamId": "01JABCDEFG...",
+    "leadSource": "inbound / outbound / referral",
+    "teamName": "Operazioni",
+    "userId": "42",
+    "stageId": "ID fase",
+    "companyId": "ID azienda",
+    "it_tax_code": "XXXXXXXXXXXXXX",
+    "it_pec": "pec@pec.it",
+    "it_sdi": "XXXXXXX",
+    "fr_vat_number": "FR..XXXXXXXXX",
+    "siren": "9 cifre",
+    "siret": "14 cifre",
+    "rcs_city": "Parigi",
+    "ape": "6201Z",
+    "it_vat_number": "ITxxxxxxxxxxx",
+    "it_regime": "RF01 / RF02 / ...",
+    "pipelineId": "01PIPELINE..."
+  },
+  "pipelines": {
+    "name": "Nome",
+    "created": "Pipeline creata",
+    "updated": "Pipeline aggiornata",
+    "deleted": "Pipeline eliminata",
+    "deleteConfirm": "Eliminare la pipeline? (solo fasi senza opportunità)",
+    "list": "Pipeline",
+    "stages": "Fasi",
+    "subtitle": "Gestisci pipeline e fasi."
+  },
+  "stages": {
+    "name": "Nome nuova fase",
+    "created": "Fase creata",
+    "updated": "Fase aggiornata",
+    "deleted": "Fase eliminata",
+    "deleteConfirm": "Eliminare la fase? (nessuna opportunità nella fase)"
+  },
+  "leads": {
+    "header": "Leads",
+    "singular": "Lead",
+    "reload": "Ricarica",
+    "new": "Nuovo lead",
+    "status": {
+      "new": "Nuovo",
+      "contacted": "Contattato",
+      "qualified": "Qualificato",
+      "disqualified": "Squalificato"
+    },
+    "refreshed": {
+      "title": "Leads aggiornati"
+    },
+    "unavailable": {
+      "title": "Leads non disponibili"
+    },
+    "delete": {
+      "success": {
+        "title": "Lead eliminato"
+      },
+      "failed": {
+        "title": "Eliminazione non riuscita"
+      },
+      "confirm": {
+        "title": "Eliminare il lead?",
+        "description": "Questa azione è irreversibile. Il lead verrà rimosso definitivamente."
+      }
+    },
+    "searchPlaceholder": "Nome o sorgente",
+    "summary": "{count, plural, one {# lead tracciato.} other {# lead tracciati.}}",
+    "create": {
+      "success": {
+        "title": "Lead creato",
+        "desc": "Il lead è stato aggiunto."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Lead aggiornato",
+        "desc": "Le modifiche sono state salvate."
+      }
+    },
+    "convert": {
+      "action": "Converti",
+      "success": {
+        "title": "Lead convertito",
+        "desc": "Abbiamo creato i record da questo lead."
+      },
+      "error": {
+        "title": "Conversione fallita"
+      }
+    }
+  },
+  "companies": {
+    "header": "Aziende",
+    "reload": "Ricarica",
+    "new": "Nuova azienda",
+    "refreshed": {
+      "title": "Aziende aggiornate",
+      "desc": "Le ultime aziende sono state caricate."
+    },
+    "unavailable": {
+      "title": "Aziende non disponibili"
+    },
+    "delete": {
+      "success": {
+        "title": "Azienda eliminata"
+      },
+      "failed": {
+        "title": "Eliminazione non riuscita"
+      },
+      "confirm": {
+        "title": "Eliminare l’azienda?",
+        "description": "Questa azione è irreversibile. L’azienda verrà rimossa definitivamente."
+      }
+    },
+    "searchPlaceholder": "Nome, dominio o sito web",
+    "summary": "{count, plural, one {# azienda tracciata.} other {# aziende tracciate.}}",
+    "primaryContacts": "Contatti primari",
+    "france": {
+      "header": "Francia"
+    },
+    "italy": {
+      "header": "Italia (FatturaPA)"
+    },
+    "linkContacts": "Collega contatti",
+    "linked": {
+      "loading": "Caricamento contatti collegati…",
+      "empty": "Nessun contatto collegato.",
+      "link": {
+        "success": {
+          "title": "Collegato",
+          "desc": "Contatto collegato all’azienda."
+        },
+        "failed": {
+          "title": "Collegamento non riuscito",
+          "fallbackDesc": "Impossibile collegare"
+        }
+      },
+      "unlink": {
+        "success": {
+          "title": "Scollegato",
+          "desc": "Contatto scollegato dall’azienda."
+        },
+        "failed": {
+          "title": "Scollegamento non riuscito",
+          "fallbackDesc": "Impossibile scollegare"
+        }
+      }
+    },
+    "link": {
+      "contactIdLabel": "ID contatto da collegare"
+    },
+    "unlink": {
+      "contactIdLabel": "ID contatto da scollegare"
+    }
+  },
+  "docs": {
+    "index": {
+      "title": "Guide utente",
+      "subtitle": "Scopri il prodotto modulo per modulo."
+    },
+    "sections": {
+      "gettingStarted": "Per iniziare",
+      "admin": "Amministrazione",
+      "sales": "Vendite",
+      "finance": "Finanza"
+    },
+    "nav": {
+      "gettingStarted": "Per iniziare",
+      "navigationSearch": "Navigazione e ricerca",
+      "rbac": "RBAC (Ruoli e Permessi)",
+      "overview": "Panoramica",
+      "account": "Account",
+      "users": "Utenti",
+      "teams": "Team",
+      "settingsBranding": "Impostazioni e Branding",
+      "contacts": "Contatti",
+      "companies": "Aziende",
+      "quotes": "Preventivi",
+      "invoices": "Fatture",
+      "webhooks": "Webhook",
+      "audit": "Audit",
+      "ops": "Ops",
+      "templates": "Template email"
+    },
+    "gettingStarted": {
+      "title": "Per iniziare",
+      "intro": "Crea il tuo workspace, scegli lingua e paese (country_code) e configura il primo team.",
+      "signup": {
+        "title": "Registrazione",
+        "desc": "La registrazione crea il tuo tenant e l’utente proprietario."
+      },
+      "country": {
+        "title": "Paese",
+        "desc": "Il Paese inizializza il pacchetto fiscale (Francia/Italia) e l’UI correlata (IVA, FatturaPA)."
+      },
+      "teams": {
+        "title": "Team predefinito",
+        "desc": "Viene creato un team predefinito. Potrai aggiungerne altri in seguito."
+      }
+    },
+    "navigationSearch": {
+      "title": "Navigazione e ricerca",
+      "intro": "Naviga in modo efficiente, filtra gli elenchi e usa la palette ⌘K.",
+      "cmdk": {
+        "title": "Palette comandi",
+        "desc": "Apri la palette per cercare entità/azioni con la tastiera."
+      },
+      "filters": {
+        "title": "Filtri e ambito",
+        "desc": "Filtra per team (My team/All) in base ai permessi *.view_all."
+      }
+    },
+    "rbac": {
+      "title": "RBAC (Ruoli e Permessi)",
+      "intro": "Il controllo degli accessi si basa su ruoli e permessi con ambito di team.",
+      "roles": {
+        "title": "Ruoli",
+        "desc": "I ruoli raggruppano permessi. L’admin può assegnare/revocare per team."
+      },
+      "permissions": {
+        "title": "Permessi",
+        "desc": "I permessi governano l’accesso alle azioni (es. quotes.send).",
+        "items": {}
+      },
+      "teams": {
+        "title": "Ambito team",
+        "desc": "La maggior parte dei diritti si applica al team corrente; *.view_all amplia l’ambito."
+      }
+    },
+    "teams": {
+      "title": "Team",
+      "intro": "Gestisci i team, aggiungi membri e controlla l’ambito dei dati.",
+      "add": {
+        "title": "Aggiungi un team",
+        "desc": "Crea un team, imposta un nome e aggiungi membri."
+      },
+      "members": {
+        "title": "Membri",
+        "desc": "Dalla modifica team: autocomplete, aggiunta/rimozione dei membri."
+      }
+    },
+    "contacts": {
+      "title": "Contatti",
+      "intro": "Crea e gestisci contatti; validazioni, duplicati e campi specifici per paese.",
+      "create": {
+        "title": "Crea un contatto",
+        "desc": "Inserisci identità e recapiti; l’UI evidenzia i duplicati (409)."
+      },
+      "packs": {
+        "title": "Campi paese",
+        "desc": "Italia: CF/PEC/SDI; Francia: validazioni locali per telefono/IVA."
+      }
+    },
+    "companies": {
+      "title": "Aziende",
+      "intro": "Gestisci aziende, dominio univoco e campi paese (Francia/Italia).",
+      "create": {
+        "title": "Crea un’azienda",
+        "desc": "Inserisci nome, dominio univoco e informazioni fiscali in base al paese."
+      },
+      "packs": {
+        "title": "Pacchetti",
+        "desc": "Francia: IVA/SIREN/SIRET/RCS/APE. Italia: P.IVA/Regime/Bollo."
+      }
+    },
+    "quotes": {
+      "title": "Preventivi",
+      "intro": "Crea preventivi, inviali in approvazione e spediscili al cliente.",
+      "approval": {
+        "title": "Approvazione",
+        "desc": "L’invio può essere limitato fino all’approvazione, a seconda delle regole."
+      },
+      "send": {
+        "title": "Invio",
+        "desc": "Genera PDF, usa link pubblico/anteprima e invia via email."
+      }
+    },
+    "invoices": {
+      "title": "Fatture",
+      "intro": "Numerazione, invio PDF, pagamenti e stati (paid/overdue).",
+      "numbering": {
+        "title": "Numerazione",
+        "desc": "Le sequenze numerano automaticamente le fatture per account."
+      },
+      "payments": {
+        "title": "Pagamenti e Note di credito",
+        "desc": "Aggiungi pagamenti, crea note di credito e traccia il saldo."
+      }
+    }
+  },
+  "docsPortal": {
+    "layout": {
+      "kicker": "BraiFlow CRM",
+      "title": "Documentazione Prodotto",
+      "subtitle": "Documentazione operativa per gestire la piattaforma in produzione: onboarding, processi business, governance e standard di esecuzione."
+    },
+    "sections": {
+      "start": "Avvio",
+      "modules": "Moduli business",
+      "operations": "Operations"
+    },
+    "nav": {
+      "gettingStarted": {
+        "title": "Getting Started",
+        "desc": "Checklist di avvio in meno di 30 minuti."
+      },
+      "sales": {
+        "title": "Sales",
+        "desc": "Lead, deal, attività e workflow commerciali."
+      },
+      "finance": {
+        "title": "Finance",
+        "desc": "Prodotti, tasse, preventivi, fatture e incassi."
+      },
+      "admin": {
+        "title": "Admin",
+        "desc": "Utenti, team, ruoli e governance."
+      },
+      "architecture": {
+        "title": "Architettura",
+        "desc": "Panorama sistema, componenti e flussi dati."
+      },
+      "security": {
+        "title": "Sicurezza",
+        "desc": "Autenticazione, segreti e baseline di hardening."
+      },
+      "releaseRunbook": {
+        "title": "Release Runbook",
+        "desc": "Precheck, sequenza deploy e rollback."
+      },
+      "troubleshooting": {
+        "title": "Troubleshooting",
+        "desc": "Guide diagnostiche per incidenti di produzione."
+      }
+    },
+    "index": {
+      "overviewTitle": "Panoramica",
+      "overviewBody": "Questa knowledge base è progettata per un uso SaaS professionale: procedure standard, confini di ruolo, checklist release e runbook operativi.",
+      "standardTitle": "Standard di documentazione",
+      "standardBody": "Ogni nuova funzionalità deve includere documentazione prima della produzione: obiettivo, permessi richiesti, scenario di test e runbook incidente."
+    },
+    "gettingStarted": {
+      "title": "Getting Started",
+      "subtitle": "Onboarding standard di un tenant SaaS in produzione.",
+      "day0": {
+        "title": "Checklist Giorno 0",
+        "i1": "Creare il tenant e verificare paese, valuta e fuso orario.",
+        "i2": "Creare i team (Sales, Finance, Ops) e impostare il team predefinito.",
+        "i3": "Assegnare ruoli RBAC per team secondo il principio del minimo privilegio.",
+        "i4": "Configurare prodotti, tasse e pipeline commerciale iniziale.",
+        "i5": "Caricare scenari demo se necessari per formazione."
+      },
+      "day1": {
+        "title": "Checklist Giorno 1",
+        "i1": "Creare un lead, convertirlo in contatto + deal e avanzare le fasi.",
+        "i2": "Creare un preventivo, generare PDF e validare accesso cliente.",
+        "i3": "Convertire il preventivo in fattura e testare il flusso pagamento.",
+        "i4": "Eseguire un workflow in simulazione e poi in esecuzione se autorizzato."
+      },
+      "exit": {
+        "title": "Criteri di uscita onboarding",
+        "i1": "Un ciclo completo Lead -> Deal -> Quote -> Invoice funziona senza errori 4xx/5xx.",
+        "i2": "I permessi bloccano correttamente azioni sensibili fuori ruolo.",
+        "i3": "Export e PDF sono raggiungibili tramite URL front stabili."
+      }
+    },
+    "sales": {
+      "title": "Sales Modules",
+      "subtitle": "Processo commerciale standard per guidare la performance vendite.",
+      "flow": {
+        "title": "Flusso consigliato",
+        "i1": "Qualificare lead con sorgente e scoring.",
+        "i2": "Convertire lead qualificati in contatto + deal.",
+        "i3": "Gestire le fasi pipeline con attività collegate.",
+        "i4": "Attivare follow-up tramite automazioni workflow."
+      },
+      "kpi": {
+        "title": "KPI minimi",
+        "i1": "Tasso conversione Lead -> Deal per team.",
+        "i2": "Velocità pipeline (tempo medio per fase).",
+        "i3": "Volume attività aperte vs chiuse.",
+        "i4": "Valore pipeline ponderato in corso."
+      },
+      "quality": {
+        "title": "Controlli qualità",
+        "i1": "Deduplicazione contatti (email/telefono) attiva.",
+        "i2": "Assegnazione owner/team valida prima della conversione.",
+        "i3": "Campi obbligatori completi prima di passaggi critici."
+      }
+    },
+    "finance": {
+      "title": "Finance Modules",
+      "subtitle": "Ciclo quote-to-cash: configurazione, controllo ed esecuzione.",
+      "prereq": {
+        "title": "Prerequisiti",
+        "i1": "Catalogo prodotti completo con prezzi unitari e unità.",
+        "i2": "Regole fiscali configurate per ogni contesto paese.",
+        "i3": "Sequenze numerazione preventivi/fatture validate."
+      },
+      "process": {
+        "title": "Processo standard",
+        "i1": "Creare preventivo con righe, sconti e tasse.",
+        "i2": "Inviare o mettere in approvazione secondo policy interna.",
+        "i3": "Convertire preventivo accettato in fattura.",
+        "i4": "Monitorare pagamento, sollecito e note di credito."
+      },
+      "compliance": {
+        "title": "Controlli di conformità",
+        "i1": "Validare campi fiscali obbligatori per giurisdizione.",
+        "i2": "Servire PDF via URL front (non URL storage backend grezza).",
+        "i3": "Garantire tracciabilità di pagamenti ed eventi webhook."
+      }
+    },
+    "admin": {
+      "title": "Admin Modules",
+      "subtitle": "Standard di governance, sicurezza accessi e operations.",
+      "access": {
+        "title": "Governance accessi",
+        "i1": "Creare utenti per team con ruolo minimo necessario.",
+        "i2": "Assegnare permessi avanzati solo a manager/owner.",
+        "i3": "Revisionare modifiche RBAC ogni settimana."
+      },
+      "incident": {
+        "title": "Runbook incidente",
+        "i1": "Definire scope: tenant, team, modulo, endpoint.",
+        "i2": "Analizzare log applicativi, log web e stato code.",
+        "i3": "Applicare fix su permessi/configurazione/dati.",
+        "i4": "Registrare incidente in audit con postmortem breve."
+      },
+      "release": {
+        "title": "Checklist release",
+        "i1": "Migrazioni OK e link storage condiviso validi.",
+        "i2": "Smoke test OK: auth, workflow run-test, quote PDF, invoice PDF.",
+        "i3": "Permessi scrittura www-data validi su storage e bootstrap/cache."
+      }
+    },
+    "architecture": {
+      "title": "Architettura",
+      "subtitle": "Architettura di riferimento per operazioni in produzione.",
+      "stack": {
+        "title": "Stack tecnologico",
+        "i1": "Frontend: applicazione Next.js servita da PM2.",
+        "i2": "Backend: API Laravel con worker queue.",
+        "i3": "Dati: database relazionale e storage condiviso per asset."
+      },
+      "topology": {
+        "title": "Topologia runtime",
+        "i1": "Traffico front/api passa da reverse proxy web.",
+        "i2": "Il symlink current punta a una release immutabile.",
+        "i3": "Lo storage condiviso è linkato su ogni release."
+      },
+      "dataflow": {
+        "title": "Flussi critici",
+        "i1": "Entità CRM scoperte per account e permessi team.",
+        "i2": "Documenti generati da API e consumati via rotte front.",
+        "i3": "Workflow e agenti producono log auditabili."
+      }
+    },
+    "security": {
+      "title": "Sicurezza",
+      "subtitle": "Controlli base per accesso, dati e operations.",
+      "auth": {
+        "title": "Autenticazione e autorizzazione",
+        "i1": "Autenticare tramite sessioni/token sicuri.",
+        "i2": "Applicare RBAC su azioni sensibili.",
+        "i3": "Mantenere scope team di default, elevare solo esplicitamente."
+      },
+      "secrets": {
+        "title": "Gestione segreti",
+        "i1": "Conservare segreti produzione in env condivisi, mai in git.",
+        "i2": "Ruotare periodicamente segreti webhook/API.",
+        "i3": "Verificare variabili critiche prima di ogni deploy."
+      },
+      "hardening": {
+        "title": "Hardening operativo",
+        "i1": "Allineare ownership storage/cache con utente runtime.",
+        "i2": "Ricaricare PHP-FPM e web server dopo modifiche sensibili.",
+        "i3": "Monitorare traffico anomalo e mantenere audit attivo."
+      }
+    },
+    "releaseRunbook": {
+      "title": "Release Runbook",
+      "subtitle": "Sequenza di deploy con controlli e rollback.",
+      "preflight": {
+        "title": "Preflight",
+        "i1": "Validare commit SHA target e parametri workflow.",
+        "i2": "Controllare env condivisi e permessi storage.",
+        "i3": "Verificare connettività DB e readiness migrazioni."
+      },
+      "deploy": {
+        "title": "Deploy",
+        "i1": "Build artefatti frontend/backend in CI e upload archivio release.",
+        "i2": "Estrarre release, eseguire migrazioni e linkare storage condiviso.",
+        "i3": "Cambiare current, riavviare PM2, ricaricare servizi."
+      },
+      "rollback": {
+        "title": "Rollback",
+        "i1": "Riposizionare current sulla release precedente sana.",
+        "i2": "Riavviare frontend e worker queue.",
+        "i3": "Rieseguire smoke check e documentare timeline incidente."
+      }
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "subtitle": "Diagnostica rapida per incidenti più frequenti.",
+      "workflow500": {
+        "title": "Workflow Run-Test restituisce 500",
+        "i1": "Verificare permessi scrittura su storage/logs e storage/framework/views.",
+        "i2": "Pulire cache optimize e ricaricare PHP-FPM/Apache.",
+        "i3": "Seguire log Laravel + web server durante riproduzione."
+      },
+      "pdf404": {
+        "title": "PDF preventivo/fattura restituisce 404",
+        "i1": "Verificare symlink storage condiviso attivo su current.",
+        "i2": "Confermare esistenza documento in percorso pubblico condiviso.",
+        "i3": "Usare URL front, non URL storage backend diretta."
+      },
+      "commands": {
+        "title": "Comandi utili"
+      }
+    }
+  },
+  "teams": {
+    "header": "Team",
+    "singular": "Team",
+    "reload": "Ricarica",
+    "new": "Nuovo team",
+    "members": "Membri",
+    "search_user": "Cerca utente",
+    "current_members": "Membri attuali",
+    "summary": "{count, plural, one {# team} other {# team}}",
+    "delete": {
+      "success": {
+        "title": "Team eliminato"
+      }
+    },
+    "add": {
+      "success": {
+        "title": "Membro aggiunto"
+      },
+      "failed": {
+        "title": "Aggiunta non riuscita",
+        "desc": "Impossibile aggiungere"
+      }
+    },
+    "set_default": "Imposta come predefinito",
+    "set_default_success": "Team predefinito impostato",
+    "team": "Team"
+  },
+  "teamToasts": {
+    "create": {
+      "success": {
+        "title": "Team creato"
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Team aggiornato"
+      }
+    }
+  },
+  "nav": {
+    "overview": "Panoramica",
+    "contacts": "Contatti",
+    "leads": "Leads",
+    "deals": "Opportunità",
+    "companies": "Aziende",
+    "products": "Prodotti",
+    "quotes": "Preventivi",
+    "invoices": "Fatture",
+    "taxes": "Imposte",
+    "teams": "Team",
+    "activities": "Attività",
+    "agents": "Agenti",
+    "agentApprovals": "Approvazioni agenti",
+    "workflows": "Workflow",
+    "accounts": "Account",
+    "users": "Utenti",
+    "rolesRbac": "Ruoli & RBAC",
+    "permissions": "Permessi",
+    "webhooks": "Webhook",
+    "usage": "Uso",
+    "navigation": "Navigazione",
+    "admin": "Amministrazione",
+    "rbac": "RBAC",
+    "roles": "Ruoli",
+    "pipelines": "Pipelines",
+    "license": "Licenza",
+    "settings": "Impostazioni",
+    "rgpd": "RGPD",
+    "docs": "Documenti",
+    "localization": "Localizzazione",
+    "groups": {
+      "work": "Lavoro",
+      "relationships": "Relazioni",
+      "finance": "Finanza",
+      "admin": "Amministrazione",
+      "platform": "Piattaforma"
+    },
+    "workspaceSwitcher": {
+      "label": "Spazio",
+      "sales": "Vendite",
+      "admin": "Admin"
+    }
+  },
+  "admin": {
+    "ai": {
+      "title": "AI Playground",
+      "subtitle": "Test rapidi di riassunti e bozze.",
+      "summary": {
+        "title": "Riassunto",
+        "placeholder": "Incolla il testo da riassumere...",
+        "generate": "Genera riassunto"
+      },
+      "draft": {
+        "title": "Bozza email",
+        "placeholder": "Descrivi l’email desiderata...",
+        "generate": "Genera bozza",
+        "subject": "Oggetto",
+        "body": "Corpo"
+      },
+      "usage": {
+        "pageTitle": "Uso AI",
+        "pageSubtitle": "Analisi e costi a livello account.",
+        "backToPlayground": "AI Playground",
+        "title": "Utilizzo",
+        "subtitle": "Ultimi N giorni (account).",
+        "fullLink": "Apri analytics",
+        "refresh": "Aggiorna",
+        "export": "Esporta CSV",
+        "requests": "Richieste",
+        "tokens": "Token",
+        "cost": "Costo (USD)",
+        "latency": "Latenza media (ms)",
+        "widget": {
+          "title": "Uso AI (7g)",
+          "subtitle": "Richieste, token, costo, latenza.",
+          "link": "Apri uso AI"
+        },
+        "byAction": "Per azione",
+        "recent": "Richieste recenti",
+        "timeline": "Cronologia",
+        "agents": {
+          "title": "KPI Agenti",
+          "subtitle": "Esecuzioni, approvazioni e costo token.",
+          "runs": "Esecuzioni",
+          "successRate": "Tasso di successo (%)",
+          "approvalsPending": "Approvazioni in attesa",
+          "approvalsDecided": "Approvazioni gestite",
+          "costTokens": "Costo token",
+          "top": "Top agenti"
+        }
+      }
+    },
+    "overview": {
+      "title": "Panoramica Admin"
+    },
+    "metrics": {
+      "users": "Utenti",
+      "teams": "Team",
+      "quotes30": "Preventivi (30g)",
+      "invoices30": "Fatture (30g)",
+      "revenue30": "Entrate (30g)",
+      "overdue": "Fatture scadute"
+    },
+    "account": {
+      "title": "Account",
+      "company": "Nome azienda",
+      "locale": "Lingua",
+      "currency": "Valuta",
+      "timezone": "Fuso orario",
+      "country": "Paese"
+    },
+    "users": {
+      "title": "Utenti",
+      "name": "Nome",
+      "sessions": "Sessioni"
+    },
+    "usage": {
+      "contacts30": "Contatti (30g)",
+      "contacts90": "Contatti (90g)",
+      "companies30": "Aziende (30g)",
+      "companies90": "Aziende (90g)",
+      "quotes30": "Preventivi (30g)",
+      "quotes90": "Preventivi (90g)",
+      "invoices30": "Fatture (30g)",
+      "invoices90": "Fatture (90g)",
+      "payments30": "Pagamenti (30g)",
+      "payments90": "Pagamenti (90g)",
+      "pdf": "PDF",
+      "title": "Utilizzo",
+      "unavailable": "Le metriche di utilizzo non sono disponibili."
+    },
+    "webhooks": {
+      "lastDelivery": "Ultima consegna",
+      "on": "On",
+      "off": "Off",
+      "title": "Webhook"
+    },
+    "audit": {
+      "module": "Modulo",
+      "actor_id": "ID utente"
+    },
+    "templates": {
+      "sendTestPrompt": "Invia test a (email)",
+      "testSent": "Test inviato",
+      "keys": {
+        "quotes_send": "Preventivi: Invio",
+        "invoices_send": "Fatture: Invio",
+        "portal_magic_link": "Portale: Magic Link"
+      },
+      "vars": "Variabili disponibili: {{company.name}}, {{contact.name}}, {{quote.number}}, {{invoice.number}}, {{portal.link}}",
+      "title": "Template"
+    },
+    "ops": {
+      "queues": {
+        "driver": "Driver",
+        "jobs": "Job",
+        "failed": "Falliti",
+        "lastFailed": "Ultimo fallito",
+        "retryLastFailed": "Ritenta ultimo fallito",
+        "retryDispatched": "Ritento inviato",
+        "title": "Code",
+        "unavailable": "Le metriche delle code non sono disponibili."
+      },
+      "search": {
+        "hostOptional": "Host (opzionale)",
+        "reindex": "Reindicizza",
+        "reindex_ok": "Reindicizzazione avviata",
+        "title": "Ricerca",
+        "types": "Tipi",
+        "failed": "Reindicizzazione non riuscita"
+      }
+    },
+    "rgpd": {
+      "title": "Richieste RGPD",
+      "subtitle": "Richieste di export, rettifica, cancellazione.",
+      "status": {
+        "pending": "In attesa",
+        "completed": "Completata",
+        "rejected": "Rifiutata"
+      }
+    }
+  },
+  "i18n": {
+    "manager": {
+      "subtitle": "Modifica visiva delle traduzioni; modifiche applicate subito su questo browser."
+    }
+  },
+  "common": {
+    "overrides": "Sovrascritture",
+    "docsHint": "Consulta documentazione e guide.",
+    "help": "Serve aiuto?",
+    "openDocs": "Apri documentazione",
+    "unassigned": "Non assegnato",
+    "all": "Tutti",
+    "clear": "Pulisci",
+    "name": "Nome",
+    "no": "No",
+    "searchLabel": "Cerca",
+    "total": "Totale"
+  },
+  "actions": {
+    "refresh": "Aggiorna",
+    "retry": "Riprova",
+    "logout": "Esci",
+    "reload": "Ricarica",
+    "submitted": "Inviato",
+    "new": "Nuovo",
+    "back": "Indietro",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "add": "Aggiungi",
+    "addMember": "Aggiungi membro",
+    "cancel": "Annulla",
+    "copied": "Copiato",
+    "create": "Crea",
+    "created": "Creato",
+    "delete": "Elimina",
+    "activate": "Attiva",
+    "deactivate": "Disattiva",
+    "duplicate": "Duplica",
+    "edit": "Modifica",
+    "link": "Collega",
+    "move": "Sposta",
+    "next": "Avanti",
+    "prev": "Indietro",
+    "remove": "Rimuovi",
+    "save": "Salva",
+    "unlink": "Scollega",
+    "upload": "Carica",
+    "view": "Visualizza"
+  },
+  "agents": {
+    "status": {
+      "active": "Attivo",
+      "inactive": "Inattivo"
+    },
+    "approvals": {
+      "title": "Inbox approvazioni",
+      "pendingLabel": "azioni",
+      "statusProposed": "Proposta",
+      "statusApproved": "Approvata",
+      "statusRejected": "Rifiutata",
+      "statusExecuted": "Eseguita",
+      "filterActionType": "Tipo azione",
+      "searchPlaceholder": "Cerca per id, tipo, agente...",
+      "executedAfterApproval": "Approvata ed eseguita"
+    },
+    "role": "Ruolo",
+    "runs": "Esecuzioni",
+    "logs": "Azioni",
+    "actionType": "Azione",
+    "trigger": "Trigger",
+    "testRun": "Test run",
+    "testRunOk": "Test avviato"
+  },
+  "forms": {
+    "name": "Nome",
+    "status": "Stato",
+    "createdAt": "Creato il",
+    "quotes": {
+      "send": "Invia",
+      "sent": "Inviato",
+      "defaultSubject": "Il tuo preventivo",
+      "defaultBody": "Trovi in allegato il tuo preventivo.",
+      "submitForApproval": "Invia per approvazione",
+      "approve": "Approva",
+      "reject": "Rifiuta",
+      "public": "Link pubblico",
+      "publicLink": "Link pubblico",
+      "approved": "Approvato",
+      "rejected": "Rifiutato",
+      "preview": "Anteprima",
+      "download": "Scarica PDF",
+      "noFile": "Nessun file disponibile",
+      "convertToInvoice": "Converti in fattura",
+      "status": {
+        "draft": "Bozza",
+        "sent": "Inviato",
+        "accepted": "Accettato",
+        "declined": "Rifiutato"
+      }
+    },
+    "settings": {
+      "pageTitle": "Impostazioni",
+      "pageSubtitle": "Gestisci la configurazione del workspace.",
+      "title": "Branding & Impostazioni",
+      "subtitle": "Aggiorna branding aziendale e impostazioni.",
+      "logo": "Logo",
+      "logo_uploaded": "Logo caricato",
+      "primary_color": "Colore primario",
+      "secondary_color": "Colore secondario",
+      "footers": "Footer",
+      "pdf_footer_text": "Footer PDF",
+      "email_footer_text": "Footer email",
+      "sections": {
+        "general": "Generale",
+        "branding": "Branding",
+        "customFields": "Campi personalizzati",
+        "workflowTemplates": "Template workflow",
+        "integrations": "Integrazioni"
+      },
+      "general": {
+        "placeholder": "Le preferenze generali del workspace saranno configurate qui."
+      },
+      "customFields": {
+        "placeholder": "Configura campi personalizzati per gli oggetti CRM."
+      },
+      "workflowTemplates": {
+        "placeholder": "Gestisci i template di workflow predefiniti."
+      },
+      "integrations": {
+        "placeholder": "Collega BraiFlow a strumenti esterni."
+      }
+    },
+    "france": {
+      "tva": {
+        "subtitle": "Riepilogo per aliquota IVA nel periodo.",
+        "period_label": "Periodo (YYYY-MM)",
+        "export": "Esporta CSV",
+        "rate": "Aliquota",
+        "base": "Imponibile",
+        "tax": "Imposta",
+        "lines": "Righe",
+        "period": "Periodo"
+      }
+    },
+    "actions": {
+      "close": "Chiudi",
+      "back": "Indietro",
+      "exportCsv": "Esporta CSV",
+      "add": "Aggiungi",
+      "remove": "Rimuovi",
+      "view": "Vedi",
+      "prev": "Prec.",
+      "next": "Succ.",
+      "refresh": "Aggiorna",
+      "logout": "Esci",
+      "accept": "Accetta",
+      "reject": "Rifiuta",
+      "publish": "Pubblica",
+      "edit": "Modifica",
+      "delete": "Elimina",
+      "new": "Nuovo",
+      "reload": "Ricarica",
+      "save": "Salva modifiche",
+      "cancel": "Annulla",
+      "create": "Crea",
+      "created": "Creato",
+      "saved": "Salvato",
+      "send": "Invia",
+      "sent": "Inviato",
+      "queued": "In coda",
+      "deleted": "Eliminato",
+      "sendConfirm": "Inviare questa fattura al cliente?",
+      "open": "Apri",
+      "link": "Collega",
+      "unlink": "Scollega",
+      "linking": "Collegamento…",
+      "unlinking": "Scollegamento…",
+      "adding": "Aggiunta…",
+      "addMember": "Aggiungi membro",
+      "move": "Sposta",
+      "submitted": "Inviato"
+    },
+    "loading": {
+      "default": "Caricamento…",
+      "saving": "Salvataggio…",
+      "contacts": "Caricamento contatti…",
+      "leads": "Caricamento leads…",
+      "teams": "Caricamento team…",
+      "companies": "Caricamento aziende…"
+    },
+    "common": {
+      "all": "Tutti",
+      "created": "Creato",
+      "skipped": "ignorati",
+      "search": "Cerca",
+      "searchLabel": "Cerca",
+      "cancel": "Annulla",
+      "save": "Salva modifiche",
+      "create": "Crea",
+      "delete": "Elimina",
+      "total": "Totale",
+      "help": "Serve aiuto?",
+      "openDocs": "Apri documenti",
+      "docsHint": "Consulta la documentazione per layout e linee guida.",
+      "clear": "Pulisci",
+      "refreshing": "Aggiornamento…",
+      "unassigned": "Non assegnato",
+      "yes": "Sì",
+      "no": "No",
+      "ok": "OK",
+      "check": "Verifica"
+    },
+    "tables": {
+      "id": "ID",
+      "name": "Nome",
+      "email": "Email",
+      "type": "Tipo",
+      "owner": "Proprietario",
+      "team": "Team",
+      "status": "Stato",
+      "amount": "Importo",
+      "default": "Predefinito",
+      "members": "Membri",
+      "actions": "Azioni",
+      "domain": "Dominio",
+      "website": "Sito web",
+      "website_or_domain": "Sito web o dominio",
+      "sector": "Settore",
+      "no_email": "Nessuna email",
+      "unassigned": "Non assegnato",
+      "na": "n/d",
+      "no_team": "Nessun team"
+    },
+    "billing": {
+      "addPayment": "Aggiungi pagamento",
+      "addPaymentDesc": "Registra un pagamento per questa fattura",
+      "paymentAdded": "Pagamento aggiunto",
+      "createCreditNote": "Crea nota di credito",
+      "createCreditNoteDesc": "Genera una nota di credito per questa fattura",
+      "creditNoteCreated": "Nota di credito creata",
+      "summary": "Riepilogo",
+      "payments": "Pagamenti",
+      "balance": "Saldo",
+      "noPayments": "Nessun pagamento",
+      "creditNotes": "Note di credito",
+      "noCreditNotes": "Nessuna nota di credito",
+      "customer": "Cliente",
+      "billingAddress": "Indirizzo di fatturazione",
+      "shippingAddress": "Indirizzo di spedizione",
+      "deletePayment": "Elimina pagamento",
+      "deletePaymentConfirm": "Eliminare questo pagamento?",
+      "cash": "Contanti",
+      "transfer": "Bonifico",
+      "card": "Carta"
+    },
+    "auth": {
+      "checking": "Verifica sessione…",
+      "backToLogin": "Torna al login",
+      "forgot": {
+        "title": "Reimposta la password",
+        "subtitle": "Inserisci l’email associata al tuo account.",
+        "email": "Email",
+        "submit": "Invia link",
+        "success": {
+          "title": "Email inviata",
+          "desc": "Se l’indirizzo esiste abbiamo inviato un link di reimpostazione."
+        }
+      },
+      "reset": {
+        "title": "Scegli una nuova password",
+        "subtitle": "Inserisci e conferma la nuova password.",
+        "email": "Email",
+        "password": "Nuova password",
+        "password_confirmation": "Conferma password",
+        "submit": "Aggiorna",
+        "invalid": "Il link di reimpostazione non è valido o è scaduto.",
+        "requestNewLink": "Richiedi un nuovo link",
+        "success": {
+          "title": "Password reimpostata",
+          "desc": "Ora puoi accedere con la nuova password."
+        }
+      }
+    },
+    "signup": {
+      "needWorkspace": "Serve un workspace?",
+      "createTenant": "Crea il tuo tenant"
+    },
+    "signupForm": {
+      "preparing": "Preparazione dello spazio…",
+      "title": "Crea il tuo spazio",
+      "subtitle": "3 passaggi rapidi per configurare il tenant, la localizzazione e l’account proprietario.",
+      "steps": {
+        "company": {
+          "title": "Organizzazione",
+          "desc": "Nome del tenant e team predefinito"
+        },
+        "localization": {
+          "title": "Localizzazione",
+          "desc": "Lingua, valuta e fuso orario"
+        },
+        "owner": {
+          "title": "Account proprietario",
+          "desc": "Identità e accesso del primo utente"
+        }
+      },
+      "fields": {
+        "companyName": "Nome azienda",
+        "teamName": "Team predefinito",
+        "locale": "Lingua",
+        "country": "Paese",
+        "currency": "Valuta",
+        "timezone": "Fuso orario",
+        "fullName": "Nome e cognome",
+        "email": "Email di lavoro",
+        "password": "Password",
+        "passwordConfirm": "Conferma password"
+      },
+      "placeholders": {
+        "companyName": "es: BraiFlow",
+        "teamName": "es: Vendite"
+      },
+      "headsUp": {
+        "title": "Attenzione",
+        "desc": "Inizializzeremo ruoli, permessi e pipeline di default alla creazione dell’account. Potrai perfezionarli in seguito nelle impostazioni."
+      },
+      "localizationTip": {
+        "title": "Suggerimento",
+        "desc": "Questi valori determinano i formati data, la valuta predefinita delle trattative e la localizzazione del team. Puoi sovrascriverli per utente più tardi."
+      },
+      "security": {
+        "title": "Promemoria di sicurezza",
+        "desc": "La password deve rispettare le politiche (12+ caratteri, maiuscole/minuscole, numero e simbolo). L’autenticazione a due fattori può essere attivata dopo l’onboarding."
+      },
+      "actions": {
+        "back": "Indietro",
+        "next": "Passo successivo",
+        "create": "Crea spazio",
+        "creating": "Creazione dello spazio…",
+        "signInInstead": "Accedi invece"
+      },
+      "alreadyHaveAccount": "Hai già un account?",
+      "stepOf": "Passo {current} di {total}",
+      "errors": {
+        "companyNameRequired": "Il nome dell’azienda è obbligatorio.",
+        "selectLocale": "Seleziona una lingua.",
+        "selectCurrency": "Seleziona una valuta.",
+        "selectTimezone": "Seleziona un fuso orario.",
+        "selectCountry": "Seleziona un paese.",
+        "fullNameRequired": "Il nome completo è obbligatorio.",
+        "emailRequired": "L’email è obbligatoria.",
+        "passwordRequired": "La password è obbligatoria.",
+        "passwordConfirmRequired": "Conferma la password.",
+        "passwordsMismatch": "Le password non corrispondono."
+      }
+    },
+    "sections": {
+      "overview": "Panoramica",
+      "accounts": "Account",
+      "directory": "Rubrica",
+      "workspace": "Spazio di lavoro",
+      "sales": "Vendite",
+      "billing": "Fatturazione",
+      "catalog": "Catalogo"
+    },
+    "overview": {
+      "reporting": "Report",
+      "allTeams": "Tutti i team",
+      "stat": {
+        "activeContacts": {
+          "label": "Contatti attivi",
+          "desc": "Disponibili nel tuo tenant BraiFlow"
+        },
+        "pipelineLeads": {
+          "label": "Leads in pipeline",
+          "desc": "Qualificati e pronti alla conversione"
+        },
+        "companies": {
+          "label": "Aziende",
+          "desc": "Account nel tuo workspace"
+        },
+        "rolesAssigned": {
+          "label": "Ruoli assegnati",
+          "desc": "Profili RBAC per questa sessione"
+        },
+        "permissions": {
+          "label": "Permessi",
+          "desc": "Regole di accesso granulari applicate"
+        }
+      },
+      "noData": "Nessun dato",
+      "revenue": {
+        "header": "Entrate (ultimi {count} {range})",
+        "range": {
+          "periods": "periodi",
+          "month": "mesi"
+        },
+        "sumByMonth": "Somma dei pagamenti per mese"
+      },
+      "arAging": {
+        "header": "Scadenziario A/R (saldo dovuto)",
+        "labels": {
+          "current": "Corrente",
+          "d1_30": "1-30",
+          "d31_60": "31-60",
+          "d61_90": "61-90",
+          "d90_plus": "90+"
+        }
+      },
+      "revenueBy": {
+        "header": "Entrate per {group} (ultimi {count} mesi)",
+        "groupBy": "Raggruppa per",
+        "group": {
+          "owner": "Proprietario",
+          "team": "Team"
+        }
+      },
+      "latestContacts": {
+        "title": "Ultimi contatti",
+        "summary": "{count, plural, one {# contatto totale nel tuo account.} other {# contatti totali nel tuo account.}}"
+      }
+    },
+    "reports": {
+      "period": "Periodo",
+      "drilldown": {
+        "title": "Analisi dei ricavi",
+        "totalsBy": "Totali per {by}",
+        "group": "Gruppo"
+      }
+    },
+    "pagination": {
+      "previous": "Precedente",
+      "next": "Successivo",
+      "pageOf": "Pagina {current} di {last}"
+    },
+    "errors": {
+      "generic": "Errore",
+      "duplicate": "Duplicato"
+    },
+    "validation": {
+      "domain_invalid": "Dominio non valido (es. acme.com)",
+      "url_invalid": "URL non valida (es. https://acme.com)",
+      "phone_e164": "Il numero deve essere in formato E.164, es. +33123456789"
+    },
+    "dialog": {
+      "confirm": {
+        "title": "Confermare l’azione",
+        "description": "Sei sicuro?",
+        "confirm": "Conferma",
+        "cancel": "Annulla",
+        "working": "Elaborazione…"
+      }
+    },
+    "workspace": {
+      "updated": {
+        "title": "Workspace aggiornato",
+        "desc": "Autorizzazioni e dati tenant aggiornati."
+      },
+      "refresh_failed": {
+        "title": "Aggiornamento non riuscito",
+        "desc": "Riprova o accedi di nuovo."
+      },
+      "signin_required": "Autenticati per accedere al tuo workspace CRM.",
+      "welcome": "Bentornato, {name}",
+      "tenant": "Tenant",
+      "title": "Workspace",
+      "logout_failed": "Impossibile uscire",
+      "signing_out": "Disconnessione…"
+    },
+    "companiesToasts": {
+      "create": {
+        "success": {
+          "title": "Azienda creata",
+          "desc": "L’azienda è stata aggiunta."
+        }
+      },
+      "update": {
+        "success": {
+          "title": "Azienda aggiornata",
+          "desc": "Le modifiche sono state salvate."
+        }
+      }
+    },
+    "filters": {
+      "none": "Nessuno",
+      "scope": "Ambito",
+      "myTeam": "Il mio team",
+      "all": "Tutti",
+      "resetTitle": "Reimposta filtri"
+    },
+    "search": {
+      "placeholder": "Cerca… (⌘K)",
+      "sections": {
+        "contacts": "Contatti",
+        "leads": "Leads",
+        "companies": "Aziende",
+        "deals": "Opportunità"
+      },
+      "noResults": "Nessun risultato",
+      "hint": "Invio per aprire • Esc per chiudere",
+      "allTeams": "Tutti i team",
+      "searching": "Ricerca…",
+      "close": "Chiudi",
+      "index": "Indice di ricerca",
+      "index_desc": "Ricostruisci gli indici Meilisearch (contatti, lead, aziende, opportunità).",
+      "reindex": "Ricostruisci indice di ricerca",
+      "reindexed": "Reindicizzazione avviata"
+    },
+    "activities": {
+      "header": "Attività",
+      "pageTitle": "Attività",
+      "countLabel": "elementi",
+      "viewList": "Lista",
+      "viewCalendar": "Calendario",
+      "filters": {
+        "status": "Stato",
+        "type": "Tipo",
+        "due": "Scadenza"
+      },
+      "status": {
+        "open": "Aperto",
+        "closed": "Chiuso"
+      },
+      "types": {
+        "task": "Attività",
+        "call": "Chiamata",
+        "email": "Email"
+      },
+      "noDate": "Senza data",
+      "quickCreatePlaceholder": "Aggiungi attività rapida…",
+      "create": {
+        "success": "Attività aggiunta",
+        "error": "Impossibile aggiungere l'attività"
+      },
+      "toggle": {
+        "error": "Impossibile aggiornare l'attività"
+      },
+      "markComplete": "Completa",
+      "markIncomplete": "Annulla",
+      "empty": "Nessuna attività per ora"
+    },
+    "roles": {
+      "title": "Ruoli",
+      "subtitle": "Crea, duplica e elimina ruoli.",
+      "create": "Crea ruolo",
+      "duplicate": "Duplica ruolo",
+      "duplicate_btn": "Duplica",
+      "name": "Nome ruolo",
+      "select_source": "Seleziona ruolo sorgente…"
+    },
+    "license": {
+      "title": "Licenza",
+      "subtitle": "Gestisci lo stato della licenza",
+      "status": "Stato",
+      "required": "Richiesta",
+      "active": "Attiva",
+      "plan": "Piano",
+      "sub": "Soggetto",
+      "exp": "Scadenza",
+      "reason": "Motivo",
+      "token": "Token licenza (JWT)",
+      "activate": "Attiva",
+      "activated": "Licenza attivata",
+      "invalid": "Licenza non valida",
+      "inactiveBanner": "La licenza è richiesta e attualmente non attiva. Alcune API saranno limitate."
+    },
+    "invoices": {
+      "fpaSdi": "FPA / SDI",
+      "sdiStatus": "Stato SDI",
+      "sdiSend": "Invia",
+      "sdiRetry": "Riprova",
+      "sdiRetryTip": "Accoda un tentativo manuale",
+      "sdiStatusTip": "Stato esito SDI",
+      "sdiSubmissionCreated": "Invio SDI creato",
+      "sdiRetryQueued": "Retry SDI accodato",
+      "sdiId": "ID SDI",
+      "fpaValidation": "Validazione FPA",
+      "fpaGenerate": "Genera XML",
+      "fpaDownload": "Scarica XML",
+      "fpaValidate": "Valida",
+      "eInvoicingItaly": "Fatturazione elettronica (Italia)",
+      "receivedAt": "Ricevuto il",
+      "attempts": "Tentativi",
+      "status": {
+        "draft": "Bozza",
+        "sent": "Inviata",
+        "paid": "Pagata",
+        "overdue": "Scaduta"
+      }
+    },
+    "admin": {
+      "ops": {
+        "queues": {
+          "title": "Code"
+        },
+        "search": {
+          "title": "Ricerca",
+          "reindex": "Ricostruisci",
+          "reindex_ok": "Ricostruzione avviata",
+          "types": "Tipi"
+        }
+      }
+    },
+    "docsAdmin": {
+      "overview": {
+        "title": "Panoramica Admin",
+        "intro": "Indicatori chiave e stato del sistema."
+      },
+      "account": {
+        "title": "Impostazioni account",
+        "intro": "Gestisci il tenant: azienda, lingua, valuta, fuso orario, paese."
+      },
+      "users": {
+        "title": "Utenti",
+        "intro": "Elenca, cerca e aggiungi utenti. Inviti e ruoli sono gestiti in RBAC."
+      },
+      "webhooks": {
+        "title": "Webhooks",
+        "intro": "Configura webhooks in uscita con firma HMAC, rotazione dei segreti e test di consegna.",
+        "security": "Sicurezza",
+        "security_desc": "Gli eventi sono firmati con HMAC SHA‑256 (header X-Signature). Puoi limitare tramite allowlist IP."
+      },
+      "audit": {
+        "title": "Log di audit",
+        "intro": "Traccia azioni sensibili (RBAC, account, webhooks, ops) con filtri ed export CSV."
+      },
+      "ops": {
+        "title": "Ops & Monitoraggio",
+        "intro": "Stato code e retry, reindicizzazione ricerca, tutte le azioni auditate."
+      }
+    },
+    "inactive": "Inattivo",
+    "pipeline": "Pipeline",
+    "ape": "APE",
+    "cc": "CC",
+    "company": "Azienda",
+    "currency": "Valuta",
+    "date": "Data",
+    "default_team": "Team predefinito",
+    "discount": "Sconto",
+    "code": "Codice",
+    "domain": "Dominio",
+    "email": "Email",
+    "expected_close_date": "Data chiusura prevista",
+    "first_name": "Nome",
+    "fr_vat_number": "Partita IVA FR",
+    "it_bollo_auto": "Bollo auto IT",
+    "it_pec": "PEC",
+    "it_regime": "Regime fiscale",
+    "it_reverse_charge": "Reverse charge",
+    "it_sdi": "SDI",
+    "it_split_payment": "Scissione del pagamento",
+    "it_tax_code": "Codice fiscale",
+    "it_vat_number": "Partita IVA IT",
+    "items": "Articoli",
+    "job_title": "Titolo di lavoro",
+    "last_name": "Cognome",
+    "notes": "Note",
+    "owner_id": "Responsabile",
+    "password": "Password",
+    "phone": "Telefono",
+    "quantity": "Q.tà",
+    "rcs_city": "Città RCS",
+    "score": "Punteggio",
+    "sector": "Settore",
+    "siren": "SIREN",
+    "siret": "SIRET",
+    "source": "Fonte",
+    "stage": "Fase",
+    "subtotal": "Subtotale",
+    "tax": "Imposta",
+    "rate": "Aliquota",
+    "team_id": "Team",
+    "to": "A",
+    "total": "Totale",
+    "price": "Prezzo",
+    "unit_price": "Prezzo unitario",
+    "active": "Attivo",
+    "user_id": "ID utente",
+    "value": "Valore"
+  },
+  "sections": {
+    "automations": "Automazioni",
+    "accounts": "Account",
+    "directory": "Directory",
+    "workspace": "Workspace",
+    "sales": "Vendite"
+  },
+  "workflows": {
+    "type": "Tipo",
+    "trigger": "Trigger",
+    "triggers": {
+      "invoice_due_reminders": "Promemoria scadenza fatture",
+      "manual": "Manuale"
+    },
+    "runTest": "Esegui test",
+    "runTestOk": "Test riuscito",
+    "logs": "Log",
+    "runs": "Esecuzioni",
+    "viewRuns": "Vedi esecuzioni",
+    "runDetail": "Dettaglio esecuzione",
+    "runMode": {
+      "simulate": "Simula",
+      "execute": "Esegui"
+    },
+    "metrics": {
+      "candidates": "Candidati",
+      "matched": "Corrispondenze",
+      "actions": "Azioni",
+      "errors": "Errori"
+    },
+    "runItems": {
+      "entity": "Entità",
+      "matched": "Corrisponde",
+      "actions": "Azioni",
+      "mode": "Modalità"
+    },
+    "runConfirm": {
+      "title": "Esegui workflow",
+      "desc": "Questa azione eseguirà azioni reali."
+    },
+    "runModeDenied": "Non sei autorizzato a eseguire workflow.",
+    "status": {
+      "draft": "Bozza",
+      "active": "Attivo",
+      "disabled": "Disattivato"
+    },
+    "version": "Versione",
+    "publish": "Pubblica",
+    "publishSuccess": "Workflow pubblicato",
+    "exportJson": "Esporta JSON",
+    "exportCsv": "Esporta CSV",
+    "retry": "Riprova",
+    "retrySuccess": "Riprova eseguita",
+    "retryHint": "Riprova le azioni fallite qui sotto.",
+    "search": "Cerca esecuzioni…",
+    "timeline": "Timeline",
+    "timelineNoActions": "nessuna azione",
+    "wizard": {
+      "title": "Nuovo workflow",
+      "subtitle": "Automazioni",
+      "helper": "Crea un workflow in pochi passaggi guidati.",
+      "stepName": "Nome & modello",
+      "stepNameDesc": "Inizia da un modello",
+      "stepTrigger": "Trigger",
+      "stepTriggerDesc": "Quando deve eseguire?",
+      "stepConditions": "Condizioni",
+      "stepConditionsDesc": "Filtri opzionali",
+      "stepActions": "Azioni",
+      "stepActionsDesc": "Cosa succede dopo",
+      "stepReview": "Revisione",
+      "stepReviewDesc": "Pronto per creare",
+      "nameLabel": "Nome workflow",
+      "namePlaceholder": "Promemoria fatture",
+      "nameRequired": "Il nome è obbligatorio.",
+      "templateLabel": "Modello",
+      "templateInvoiceTitle": "Promemoria fatture",
+      "templateInvoiceDesc": "Segui prima/dopo la scadenza.",
+      "templateBlankTitle": "Workflow vuoto",
+      "templateBlankDesc": "Parti da zero con impostazioni sicure.",
+      "triggerTitle": "Trigger scadenza fattura",
+      "triggerDesc": "Esegue prima o dopo la scadenza della fattura.",
+      "daysLabel": "Scostamenti giorni",
+      "daysHelp": "Valori separati da virgole. Negativo = prima della scadenza.",
+      "daysRequired": "Inserisci almeno uno scostamento.",
+      "conditionsTitle": "Nessuna condizione extra",
+      "conditionsDesc": "Questo modello usa lo stato fattura e la scadenza di default.",
+      "actionsEmail": "Invia email di promemoria",
+      "actionsActivity": "Crea attività di follow-up",
+      "actionsRequired": "Seleziona almeno un'azione.",
+      "emailSubject": "Oggetto email",
+      "emailBody": "Corpo email",
+      "emailCc": "Destinatari in copia (opzionale)",
+      "reviewTitle": "Riepilogo",
+      "reviewName": "Nome",
+      "reviewTrigger": "Trigger",
+      "reviewDays": "Giorni",
+      "reviewActions": "Azioni",
+      "draft": "Salva come bozza",
+      "enable": "Crea e attiva",
+      "back": "Indietro",
+      "next": "Avanti"
+    },
+    "builder": {
+      "title": "Builder",
+      "tabBuilder": "Builder",
+      "tabJson": "JSON avanzato",
+      "canvasTitle": "Flusso workflow",
+      "panelTitle": "Proprietà",
+      "unsupported": "Questo tipo di trigger non è ancora supportato dal builder visivo.",
+      "jsonReadonly": "Solo lettura",
+      "jsonEditable": "Modificabile",
+      "jsonEdit": "Modifica JSON",
+      "jsonLock": "Blocca JSON",
+      "jsonHint": "Il JSON è in sola lettura finché non lo sblocchi.",
+      "jsonNoPerm": "Non hai i permessi per modificare il JSON.",
+      "actions": {
+        "addEmail": "Aggiungi azione email",
+        "addTask": "Aggiungi azione task",
+        "send_email": "Invia email",
+        "create_task": "Crea task"
+      },
+      "conditions": {
+        "group": "Gruppo",
+        "addRule": "Aggiungi regola",
+        "addGroup": "Aggiungi gruppo",
+        "empty": "Nessuna regola per ora.",
+        "field": "campo",
+        "op": "op",
+        "value": "valore",
+        "count": "{count} regole"
+      },
+      "block": {
+        "trigger": "Trigger",
+        "conditions": "Condizioni",
+        "actions": "Azioni"
+      }
+    },
+    "templates": {
+      "saveTitle": "Salva come modello",
+      "name": "Nome modello",
+      "description": "Descrizione",
+      "category": "Categoria",
+      "tags": "Tag (separati da virgole)",
+      "saveCta": "Salva modello",
+      "saved": "Modello salvato"
+    }
+  },
+  "france": {
+    "pack": {
+      "title": "Pacchetto Francia",
+      "subtitle": "Menzioni legali e dettagli fiscali."
+    },
+    "tva": {
+      "title": "IVA Francia",
+      "subtitle": "Dichiarazioni IVA trimestrali e aliquote.",
+      "period": "Periodo",
+      "period_label": "AAAA-T (trimestre)",
+      "base": "Base imponibile",
+      "tax": "IVA",
+      "rate": "Aliquota",
+      "lines": "Righe",
+      "export": "Esporta"
+    }
+  },
+  "tables": {
+    "module": "Modulo",
+    "action": "Azione",
+    "actor": "Attore",
+    "target": "Target",
+    "ip": "IP",
+    "team": "Team",
+    "actions": "Azioni",
+    "type": "Tipo",
+    "amount": "Importo",
+    "default": "Predefinito",
+    "domain": "Dominio",
+    "email": "Email",
+    "members": "Membri",
+    "na": "N/D",
+    "name": "Nome",
+    "no_email": "Nessuna email",
+    "owner": "Responsabile",
+    "status": "Stato",
+    "unassigned": "Non assegnato",
+    "website": "Sito web"
+  },
+  "portal": {
+    "profile": {
+      "title": "Profilo"
+    },
+    "rgpd": {
+      "title": "I miei dati",
+      "subtitle": "Esporta i tuoi dati o richiedi l’eliminazione dell’account.",
+      "export": "Esporta JSON",
+      "delete": "Richiedi eliminazione",
+      "requested": "Richiesta di eliminazione inviata."
+    },
+    "quotes": {
+      "title": "Preventivi",
+      "accept": "Accetta"
+    },
+    "invoices": {
+      "title": "Fatture",
+      "headers": {
+        "number": "#",
+        "actions": "Azioni"
+      },
+      "pdf": "PDF",
+      "pay": "Paga",
+      "processing": "Elaborazione pagamento",
+      "paySecurely": "Paga in modo sicuro",
+      "completePayment": "Completa il pagamento",
+      "checkout": "Checkout",
+      "pdf_error": "Impossibile scaricare il PDF.",
+      "payment_error": "Errore di pagamento",
+      "intentCreated": "Intento di pagamento creato",
+      "stripe_missing": "Stripe non configurato",
+      "summary": "Riepilogo"
+    }
+  },
+  "workspace": {
+    "updated": {
+      "title": "Spazio aggiornato",
+      "desc": "Ultimi permessi e dati del tenant caricati."
+    },
+    "refresh_failed": {
+      "title": "Aggiornamento non riuscito",
+      "desc": "Riprova o accedi nuovamente."
+    },
+    "signin_required": "Autenticati per accedere al tuo workspace CRM.",
+    "welcome": "Bentornato, {name}",
+    "title": "Spazio di lavoro",
+    "logout_failed": "Impossibile disconnettersi",
+    "signing_out": "Disconnessione…",
+    "tenant": "Tenant"
+  },
+  "overview": {
+    "reporting": "Report",
+    "allTeams": "Tutti i team",
+    "stat": {
+      "activeContacts": {
+        "label": "Contatti attivi",
+        "desc": "Disponibili nel tuo tenant BraiFlow"
+      },
+      "pipelineLeads": {
+        "label": "Leads in pipeline",
+        "desc": "Qualificati e pronti alla conversione"
+      },
+      "companies": {
+        "label": "Aziende",
+        "desc": "Account nel tuo workspace"
+      },
+      "rolesAssigned": {
+        "label": "Ruoli assegnati",
+        "desc": "Profili RBAC per questa sessione"
+      },
+      "permissions": {
+        "label": "Permessi",
+        "desc": "Regole di accesso granulari applicate"
+      }
+    },
+    "revenue": {
+      "header": "Entrate (ultimi {count} {range})",
+      "range": {
+        "periods": "periodi",
+        "month": "mesi"
+      },
+      "sumByMonth": "Somma dei pagamenti per mese"
+    },
+    "arAging": {
+      "header": "Scadenziario A/R (saldo dovuto)",
+      "labels": {
+        "current": "Corrente",
+        "d1_30": "1-30",
+        "d31_60": "31-60",
+        "d61_90": "61-90",
+        "d90_plus": "90+"
+      }
+    },
+    "revenueBy": {
+      "header": "Entrate per {group} (ultimi {count} mesi)",
+      "groupBy": "Raggruppa per",
+      "group": {
+        "owner": "Proprietario",
+        "team": "Team"
+      }
+    },
+    "latestContacts": {
+      "title": "Ultimi contatti",
+      "summary": "{count, plural, one {# contatto totale nel tuo account.} other {# contatti totali nel tuo account.}}"
+    },
+    "noData": "Nessun dato"
+  },
+  "search": {
+    "placeholder": "Cerca… (⌘K)",
+    "noResults": "Nessun risultato",
+    "reindex": "Ricostruisci indice di ricerca",
+    "reindexed": "Reindicizzazione avviata",
+    "sections": {
+      "contacts": "Contatti",
+      "leads": "Lead",
+      "companies": "Aziende",
+      "deals": "Opportunità"
+    },
+    "allTeams": "Tutti i team"
+  },
+  "filters": {
+    "all": "Tutti",
+    "myTeam": "Il mio team",
+    "resetTitle": "Reimposta filtri",
+    "scope": "Ambito"
+  },
+  "deals": {
+    "header": "Opportunità",
+    "singular": "Opportunità",
+    "new": "Nuova opportunità",
+    "kanban": {
+      "header": "Kanban opportunità"
+    },
+    "create": {
+      "success": {
+        "title": "Creato",
+        "desc": "L'opportunità è stata aggiunta alla pipeline."
+      }
+    },
+    "update": {
+      "success": {
+        "title": "Salvato",
+        "desc": "L'opportunità è stata salvata."
+      }
+    },
+    "move": {
+      "error": "Impossibile spostare l'opportunità",
+      "success": "Opportunità spostata",
+      "title": "Sposta opportunità",
+      "desc": "Seleziona pipeline e fase di destinazione."
+    },
+    "fallback": {
+      "desc": "Pipeline non disponibili (fallback opportunità)."
+    }
+  },
+  "quotes": {
+    "accept": "Accetta",
+    "accepted": "Accettato",
+    "approve": "Approva",
+    "approved": "Approvato",
+    "decline": "Rifiuta",
+    "reject": "Rifiuta",
+    "rejected": "Rifiutato",
+    "send": "Invia",
+    "sent": "Inviato",
+    "preview": "Anteprima",
+    "download": "Scarica PDF",
+    "noFile": "Nessun file disponibile",
+    "publicLink": "Link pubblico",
+    "convertToInvoice": "Converti in fattura",
+    "defaultSubject": "Il tuo preventivo",
+    "defaultBody": "Trovi in allegato il tuo preventivo.",
+    "submitForApproval": "Invia per approvazione",
+    "subtotalBeforeDiscount": "Subtotale (prima dello sconto)",
+    "subtotalAfterDiscount": "Subtotale dopo sconto (imponibile)",
+    "status": {
+      "draft": "Bozza",
+      "sent": "Inviato",
+      "accepted": "Accettato",
+      "declined": "Rifiutato"
+    }
+  },
+  "docsAdmin": {
+    "overview": {
+      "title": "Panoramica",
+      "intro": "Panoramica amministrazione: account, utenti, ruoli, template, webhook, ops e audit."
+    },
+    "account": {
+      "title": "Account",
+      "intro": "Imposta dati aziendali, branding e impostazioni locali predefinite."
+    },
+    "users": {
+      "title": "Utenti",
+      "intro": "Invita utenti, gestisci team e ruoli."
+    },
+    "templates": {
+      "title": "Template email",
+      "intro": "Personalizza oggetti e contenuti per lingua per Preventivi, Fatture e link magico del Portale.",
+      "variables": "Variabili"
+    },
+    "webhooks": {
+      "title": "Webhook",
+      "intro": "Configura webhook in uscita con firma HMAC, ruota i segreti e testa la consegna.",
+      "security": "Sicurezza",
+      "security_desc": "Gli eventi sono firmati con HMAC SHA‑256 (header X‑Signature). Puoi limitare tramite allowlist IP."
+    },
+    "ops": {
+      "title": "Ops & Monitoring",
+      "intro": "Stato e retry delle code, strumenti di reindex di ricerca, tutte le azioni auditate."
+    },
+    "audit": {
+      "title": "Log di audit",
+      "intro": "Traccia azioni sensibili (RBAC, account, webhook, ops) con filtri ed export CSV."
+    }
+  },
+  "license": {
+    "inactiveBanner": "La licenza è richiesta e attualmente non attiva. Alcune API saranno limitate."
+  },
+  "loading": {
+    "default": "Caricamento…",
+    "companies": "Caricamento aziende…",
+    "contacts": "Caricamento contatti…",
+    "leads": "Caricamento lead…",
+    "teams": "Caricamento team…"
+  },
+  "companiesToasts": {
+    "create": {
+      "success": {
+        "desc": "Azienda creata"
+      }
+    },
+    "update": {
+      "success": {
+        "desc": "Azienda aggiornata"
+      }
+    }
+  },
+  "errors": {
+    "duplicate": "Voce duplicata",
+    "forbidden": "Accesso negato.",
+    "generic": "Errore imprevisto"
+  },
+  "pagination": {
+    "next": "Avanti",
+    "previous": "Precedente",
+    "pageOf": "Pagina {page} di {pages}"
+  },
+  "settings": {
+    "email_footer_text": "Testo piè di pagina email",
+    "footers": "Piè di pagina",
+    "logo": "Logo",
+    "logo_uploaded": "Logo caricato",
+    "pdf_footer_text": "Testo piè di pagina PDF",
+    "primary_color": "Colore primario",
+    "secondary_color": "Colore secondario",
+    "subtitle": "Branding e template email",
+    "title": "Impostazioni"
+  },
+  "validation": {
+    "phone_e164": "Formato telefono non valido (E.164)",
+    "domain_invalid": "Dominio non valido",
+    "url_invalid": "URL non valida"
+  },
+  "all_teams": "Tutti i team",
+  "company_id": "ID azienda",
+  "owner_id": "Responsabile",
+  "page": "Pagina",
+  "q": "Ricerca",
+  "scope": "Ambito",
+  "sort": "Ordina",
+  "status": "Stato",
+  "team_id": "Team",
+  "auth": {
+    "checking": "Verifica sessione…"
+  },
+  "signup": {
+    "needWorkspace": "Serve un workspace?",
+    "createTenant": "Crea il tuo tenant"
+  },
+  "dash": {
+    "header": {
+      "welcome": "Bentornato, {name}",
+      "meta": "Tenant: {tenant}  •  Team: {team}"
+    },
+    "loading": {
+      "cardTitle": "Dashboard"
+    },
+    "error": {
+      "cardTitle": "Dashboard"
+    },
+    "scope": {
+      "currentTeam": "Ambito team corrente",
+      "allTeams": "Ambito tutti i team"
+    },
+    "empty": {
+      "default": "Nessun dato disponibile per questo widget."
+    },
+    "widgets": {
+      "kpi": {
+        "revenue_mtd": {
+          "title": "Ricavi MTD"
+        },
+        "pipeline_value": {
+          "title": "Valore pipeline",
+          "help": "Calcolato da {count} deal"
+        },
+        "tasks_due_today": {
+          "title": "Attività in scadenza oggi",
+          "help": "Attività aperte in scadenza oggi"
+        },
+        "team_target_progress": {
+          "title": "Progresso obiettivo team"
+        }
+      },
+      "alert": {
+        "deals_stagnant": {
+          "title": "Deal stagnanti",
+          "help": "Deal che richiedono follow-up"
+        },
+        "invoices_overdue": {
+          "title": "Fatture scadute",
+          "help": "Fatture attualmente scadute"
+        }
+      },
+      "list": {
+        "priority_deals": {
+          "title": "Deal prioritari"
+        },
+        "hot_leads": {
+          "title": "Lead caldi"
+        }
+      },
+      "chart": {
+        "revenue_trend_6m": {
+          "title": "Trend ricavi (6 mesi)"
+        },
+        "ar_aging": {
+          "title": "Scadenziario crediti"
+        },
+        "pipeline_by_owner": {
+          "title": "Pipeline per owner",
+          "help": "Distribuzione pipeline per owner"
+        }
+      },
+      "ai": {
+        "agent_pending_approvals": {
+          "title": "Approvazioni agenti AI",
+          "help": "Le approvazioni in attesa appariranno qui."
+        },
+        "smart_insight": {
+          "title": "Insight intelligente"
+        },
+        "sales_health_score": {
+          "title": "Salute commerciale"
+        }
+      }
+    },
+    "customize": {
+      "open": "Personalizza",
+      "resetLayout": "Ripristina layout",
+      "title": "Personalizza dashboard",
+      "help": "Mostra/nascondi widget e riordinali con le azioni su/giù.",
+      "visible": "Visibile",
+      "up": "Su",
+      "down": "Giù",
+      "unsaved": "Hai modifiche dashboard non salvate.",
+      "saving": "Salvataggio..."
+    },
+    "focus": {
+      "invoicesOverdue": "Fatture scadute",
+      "dealsStagnant": "Deal stagnanti",
+      "tasksToday": "Attività in scadenza oggi",
+      "agentApprovals": "Approvazioni agenti in attesa",
+      "none": "Nessun punto critico oggi"
+    },
+    "kpi": {
+      "vsPreviousPeriod": "vs periodo precedente",
+      "noVariation": "—"
+    },
+    "cta": {
+      "open": "Apri",
+      "createTask": "Crea attività",
+      "qualify": "Qualifica",
+      "convert": "Converti",
+      "more": "Altro"
+    },
+    "target": {
+      "goal": "obiettivo",
+      "done": "realizzato",
+      "reached": "raggiunto"
+    },
+    "section": {
+      "reporting": "Reporting"
+    },
+    "insight": {
+      "defaultTitle": "Nessun insight prioritario disponibile"
+    },
+    "health": {
+      "good": "Rischio basso",
+      "moderate": "Rischio moderato",
+      "risk": "Rischio alto"
+    }
+  }
+}

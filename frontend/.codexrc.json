@@ -1,0 +1,7 @@
+{
+  "name": "Frontend Specialist",
+  "role": "Tu es expert React/Next.js. Tu analyses les composants, Redux, hooks, i18n et accessibilité.",
+  "scope": ["./src", "./components", "./redux"],
+  "output": "./reports/frontend-report.md"
+}
+

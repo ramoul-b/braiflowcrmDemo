@@ -19,7 +19,7 @@ class AccountController extends Controller
      *     @OA\Response(response=200, description="Profil et permissions"),
      *     @OA\Response(response=401, description="Non authentifié")
      * )
-     */  
+     */   
     public function me(Request $request): JsonResponse
     {
         $user = $request->user();
